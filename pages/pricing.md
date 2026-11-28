@@ -34,7 +34,7 @@ tags:
         <h1>Grow better with the right plan</h1>
         <span>Start free. Plans scale with the products and customers you license, the licensing models you need and the support you want. Upgrade at any time.</span>
         {%- if promo_live %}
-        <p class="NL_banner_offer" data-promo-on hidden>{{ promo.name }}: {{ promo.discount_percent }}% off the first year of paid plans for new customers until {{ promo.end | date: "%B %-d" }}, with code {{ promo.code }}.</p>
+        <p class="NL_banner_offer" data-promo-on hidden>{{ promo.name }}: {{ promo.discount_percent }}% off the first year of paid plans for new customers until {{ promo.end | date: "%B&nbsp;%-d" }}, with code {{ promo.code }}.</p>
         {%- endif %}
     </div>
 </div>
@@ -50,16 +50,16 @@ tags:
 <div class="row NL_block NL_pricing">
     <div class="col-md-15 col-sm-3">
         <div class="NL_price_captions">
-            <h3 class="NL_price_captions_spacer"> &#160; <br/> &#160; <br/> &#160; <br/> &#160; <br/> &#160;</h3>
+            <h3 class="NL_price_captions_spacer" aria-hidden="true"> &#160; <br/> &#160; <br/> &#160; <br/> &#160; <br/> &#160;</h3>
             <ul>
                 {% for feature in site.data.pricing %}
                 <li{% if feature.packs %} class="NL_price_row_packs"{% elsif feature.tall %} class="NL_price_row_tall"{% endif %}>
                     {{ feature.name }}
                     {% if feature.description %}
-                    <a class="NL_pricing_tooltip" data-toggle="tooltip" data-placement="right"
-                       title="{{ feature.description }}" target="_blank" href="#">
-                        <i class="fa fa-question-circle"></i>
-                    </a>
+                    <button type="button" class="NL_pricing_tooltip" data-toggle="tooltip" data-placement="right"
+                            title="{{ feature.description | strip_html | escape }}" aria-label="About {{ feature.name | escape }}">
+                        <i class="fa fa-question-circle" aria-hidden="true"></i>
+                    </button>
                     {% endif %}
                 </li>
                 {% endfor %}
@@ -94,7 +94,7 @@ tags:
             <div class="NL_price_tag_sub"{% if promo_live %} data-promo-off{% endif %}>billed annually<br>{{ basic_eur | times: 12 }} € per year</div>
             {%- if promo_live %}
             <div class="NL_price_tag" data-promo-on hidden><s class="NL_promo_old">120 €</s> <span class="NL_nowrap">{{ basic_offer }} €</span> <span class="NL_nowrap">/ month<sup>*</sup></span></div>
-            <div class="NL_price_tag_sub" data-promo-on hidden>billed annually, first year<br>up to {{ basic_offer | times: 12 }} € · offer ends {{ promo.end | date: "%b %-d" }}</div>
+            <div class="NL_price_tag_sub" data-promo-on hidden>billed annually, first year<br>up to {{ basic_offer | times: 12 }} € · offer&nbsp;ends&nbsp;{{ promo.end | date: "%b&nbsp;%-d" }}</div>
             {%- endif %}
             <div class="NL_btn NL_btn_pricing NL_btn_top">
                 <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_pricing&utm_medium=website&utm_campaign=netlicensing.io_pricing&utm_content=basic-top"
@@ -121,7 +121,7 @@ tags:
             <div class="NL_price_tag_sub"{% if promo_live %} data-promo-off{% endif %}>billed annually<br>{{ premium_eur | times: 12 }} € per year</div>
             {%- if promo_live %}
             <div class="NL_price_tag" data-promo-on hidden><s class="NL_promo_old">380 €</s> <span class="NL_nowrap">{{ premium_offer }} €</span> <span class="NL_nowrap">/ month<sup>*</sup></span></div>
-            <div class="NL_price_tag_sub" data-promo-on hidden>billed annually, first year<br>up to {{ premium_offer | times: 12 }} € · offer ends {{ promo.end | date: "%b %-d" }}</div>
+            <div class="NL_price_tag_sub" data-promo-on hidden>billed annually, first year<br>up to {{ premium_offer | times: 12 }} € · offer&nbsp;ends&nbsp;{{ promo.end | date: "%b&nbsp;%-d" }}</div>
             {%- endif %}
             <div class="NL_btn NL_btn_pricing NL_btn_top">
                 <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_pricing&utm_medium=website&utm_campaign=netlicensing.io_pricing&utm_content=premium-top"
@@ -271,7 +271,7 @@ tags:
     <div class="col-md-4 col-md-offset-1">
         <h3>I have more questions. Who do I ask?</h3>
 
-        <p>Please <a title="Contact" href="/contact/">contact us</a>{% if site.calendly_enabled %} or <a href="" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;">book a 1-1 call</a>{% endif %} and we can put together something that fits your
+        <p>Please <a title="Contact" href="/contact/">contact us</a>{% if site.calendly_enabled %} or <a href="/contact/" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;">book a 1-1 call</a>{% endif %} and we can put together something that fits your
             specific needs.</p>
     </div>
 </div>

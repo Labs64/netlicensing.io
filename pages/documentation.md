@@ -140,52 +140,52 @@ tags:
     <p class="col-md-8 col-md-offset-2">Typical integration patterns, from online validation to offline sites and existing shops. Pick the one closest to your product, or combine them.</p>
 </div>
 
-<div class="row NL_block" style="text-align:center;">
+<div class="row NL_block NL_scenario" style="text-align:center;">
     <h3 class="col-md-12">Online validation & activation</h3>
     <p class="col-md-8 col-md-offset-2">Your product validates and activates licenses online against the NetLicensing cloud service (Licensing-as-a-Service), and customers can buy licenses online right away.</p>
     <figure>
         <div class="image">
-            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-online.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Online validation & activation" width="70%">
+            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-online.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Online validation & activation" width="2648" height="780">
         </div>
     </figure>
 </div>
 
-<div class="row NL_block" style="text-align:center;">
+<div class="row NL_block NL_scenario" style="text-align:center;">
     <h3 class="col-md-12">Offline validation with the NetLicensing Agent on your customer’s premises</h3>
     <p class="col-md-8 col-md-offset-2">Some sites cannot reach the NetLicensing cloud service, for example without internet access or because of security rules. The <a href="https://netlicensing.io/wiki/netlicensing-agent">NetLicensing Agent</a> is a standalone module that runs in the local network or on a local host and answers validation requests the same way the cloud service does.</p>
     <figure>
         <div class="image">
-            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-agent-customer.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Offline validation using NetLicensing Agent on customers’ premises" width="70%">
+            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-agent-customer.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Offline validation using NetLicensing Agent on customers’ premises" width="2837" height="915">
         </div>
     </figure>
 </div>
 
-<div class="row NL_block" style="text-align:center;">
+<div class="row NL_block NL_scenario" style="text-align:center;">
     <h3 class="col-md-12">Offline validation with a license file or a cached response</h3>
     <p class="col-md-8 col-md-offset-2">Common for mobile apps and IoT devices that should send fewer validation requests. Share an <a href="https://netlicensing.io/wiki/offline-license-validation">offline validation file</a> with the customer, or cache a successful validation response in the product and reuse it until its <code>ttl</code> passes.</p>
     <figure>
         <div class="image">
-            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-offline-ttl-cache.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Offline validation using TTL & Cache" width="70%">
+            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-offline-ttl-cache.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: Offline validation using TTL & Cache" width="2762" height="780">
         </div>
     </figure>
 </div>
 
-<div class="row NL_block" style="text-align:center;">
+<div class="row NL_block NL_scenario" style="text-align:center;">
     <h3 class="col-md-12">Selling through an existing shop or billing platform</h3>
     <p class="col-md-8 col-md-offset-2">You can keep your current sales channel. Webhooks from your shop or <a href="https://netlicensing.io/wiki/billing-platforms">billing platform</a> create, extend or deactivate licenses through the REST API, and FastSpring can also connect through the open-source <a href="https://netlicensing.io/wiki/gateway">NetLicensing Gateway</a>. Every purchase ends up as a license assigned to the customer, ready for validation.</p>
     <figure>
         <div class="image">
-            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-integration-ecommerce.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: 3pp e-commerce integration using NetLicensing Gateway" width="70%">
+            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-integration-ecommerce.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: 3pp e-commerce integration using NetLicensing Gateway" width="2846" height="1313">
         </div>
     </figure>
 </div>
 
-<div class="row NL_block" style="text-align:center;">
+<div class="row NL_block NL_scenario" style="text-align:center;">
     <h3 class="col-md-12">ERP, CRM and BI integration through the REST API</h3>
     <p class="col-md-8 col-md-offset-2">Read and manage customers, licenses and transactions from your CRM, ERP, CMS or BI tools through the <a href="https://netlicensing.io/wiki/restful-api">REST API</a>, and receive <a href="https://netlicensing.io/wiki/notifications">webhook notifications</a> for new customers, new licenses, shop transactions and warning level changes.</p>
     <figure>
         <div class="image">
-            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-integration-erp-crm-bi.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: ERP & CRM integration using NetLicensing RESTful API" width="70%">
+            <img loading="lazy" decoding="async" src="{{ '/img/usage-scenarios/netlicensing-integration-erp-crm-bi.png' | prepend: site.baseurl | prepend: site.url }}" alt="NetLicensing Use Case: ERP & CRM integration using NetLicensing RESTful API" width="2841" height="780">
         </div>
     </figure>
 </div>
@@ -195,13 +195,9 @@ tags:
         <div class="col-md-8 col-md-offset-2 NL_form_light_text">
             <h2>Questions About Your Integration?</h2>
             <span>Talk to the team that builds NetLicensing about your architecture, or see how products like yours use it.</span>
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="{{ '/contact/' | relative_url }}"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn NL_wide_btn"><i class="fa fa-calendar"></i>Book a call</a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="{{ '/case-studies/' | relative_url }}" class="NL_button button_main NL_dark_btn NL_wide_btn"><i class="fa fa-lightbulb-o"></i>Example solutions</a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="{{ '/contact/' | relative_url }}"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn"><i class="fa fa-calendar"></i>Book a call</a>
+                <a href="{{ '/case-studies/' | relative_url }}" class="NL_button button_main NL_dark_btn"><i class="fa fa-lightbulb-o"></i>Example solutions</a>
             </div>
         </div>
     </div>

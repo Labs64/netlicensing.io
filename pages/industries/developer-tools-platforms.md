@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-api-keys.png' | prepend: site.baseurl | prepend: site.url }}" alt="API Key Sprawl"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-api-keys.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>API Key Management at Scale</h3>
                 <p>Issuing, scoping, rotating, and revoking API keys for thousands of developer accounts requires consistent entitlement infrastructure, especially when each key carries different rate limits and feature access.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-free-tier.png' | prepend: site.baseurl | prepend: site.url }}" alt="Free-to-Paid Friction"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-free-tier.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Free Tiers Need Clear Upgrade Paths</h3>
                 <p>Developers expect to start quickly, hit understandable limits, and upgrade without waiting for manual approval. Trial-to-paid conversion depends on entitlement checks that explain access instead of blocking work.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-usage-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt="Usage Visibility Gap"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-usage-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>No Visibility Into Developer Usage</h3>
                 <p>Without per-account usage metering, it is difficult to enforce rate limits, identify accounts approaching tier thresholds, or present upgrade prompts when a developer is already engaged.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-sdk-licensing.png' | prepend: site.baseurl | prepend: site.url }}" alt="SDK Distribution Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-developer-sdk-licensing.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>SDK Licensing Across Languages</h3>
                 <p>SDKs often ship across multiple languages, package managers, and deployment environments. Entitlement checks need to stay consistent even as pricing, limits, and supported clients evolve.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Convert Free-Tier Usage Into Paid Developer Accounts</h2>
             <span>Use NetLicensing for scoped API key entitlements, SDK licensing, rate limits, and self-serve upgrades that fit developer workflows.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=developer-tools"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=developer-tools" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

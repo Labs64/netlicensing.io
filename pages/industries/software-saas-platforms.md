@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-plan-engineering.png' | prepend: site.baseurl | prepend: site.url }}" alt="Plan Proliferation"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-plan-engineering.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Every New Plan Needs Engineering Time</h3>
                 <p>When pricing tiers are hard-coded, changing a plan means touching the codebase, writing tests, and coordinating a deployment. Subscription licensing should move as quickly as your packaging strategy.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-feature-gating.png' | prepend: site.baseurl | prepend: site.url }}" alt="Feature Gating Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-feature-gating.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Feature Gates Become Hard to Govern</h3>
                 <p>Enabling a feature for Enterprise, a reseller tenant, or a single pilot customer often creates scattered conditional logic across services. A central entitlement layer keeps access decisions visible and auditable.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-trial-upgrade.png' | prepend: site.baseurl | prepend: site.url }}" alt="Trial Conversion Leakage"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-trial-upgrade.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Trials Drift Away From Conversion</h3>
                 <p>Free trials need clear access windows, usage limits, and upgrade paths. Without structured trial enforcement, users can overstay free access while qualified accounts miss the right moment to move into a paid plan.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-tenant-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt="Multi-Tenant Entitlement Sprawl"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-tenant-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Entitlements Sprawl Across Tenants</h3>
                 <p>Enterprise accounts, teams, sub-accounts, and white-label resellers each need isolated entitlement boundaries. A shared SaaS database is rarely the right place to model every commercial exception.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Ship SaaS Features, Not Licensing Code</h2>
             <span>Use NetLicensing to externalise subscription tiers, feature gates, trial enforcement, and tenant entitlements while keeping your existing product experience intact.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=software-saas"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=software-saas" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

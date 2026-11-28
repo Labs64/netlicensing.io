@@ -58,19 +58,20 @@ sitemap:
 	</div>
 </div>
 
-<div class="NL_block row">
+<h2 class="sr-only">All Example Solutions</h2>
+<div class="NL_block row NL_case_cards">
 {% for casestudy in site.case-studies %}
     {% if casestudy.layout == 'casestudy' and casestudy.title %}
-        <a href="{{ casestudy.url }}" class="NL_cases_card col-md-6" title="Case Study: {{ casestudy.title }}">
+        <a href="{{ casestudy.url }}" class="NL_cases_card col-lg-6">
             <div>
-                <div class="view view-info col-md-5">
-                    <img loading="lazy" decoding="async" class="view-img" src="{{ casestudy.img | prepend: site.baseurl | prepend: site.url }}" alt="{{ casestudy.title }}" />
+                <div class="view view-info" aria-hidden="true">
+                    <img loading="lazy" decoding="async" class="view-img" src="{{ casestudy.img | prepend: site.baseurl | prepend: site.url }}" alt="" />
                     <div class="mask">
-                        <img loading="lazy" decoding="async" alt="{{ site.title }}" src="{{ '/img/labs64-avatar-30x30.png' | prepend: site.baseurl | prepend: site.url }}" />
+                        <img loading="lazy" decoding="async" alt="" src="{{ '/img/labs64-avatar-30x30.png' | prepend: site.baseurl | prepend: site.url }}" />
                         <p>{{ casestudy.title }}</p>
                     </div>
                 </div>
-                <div class="col-md-5 col-md-offset-1">
+                <div class="NL_case_text">
                     <h3>{{ casestudy.title }}</h3>
                     <p>{{ casestudy.description }}</p>
                 </div>

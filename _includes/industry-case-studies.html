@@ -61,7 +61,7 @@
     </p>
 </div>
 
-<div class="NL_block row">
+<div class="NL_block row NL_case_cards">
     {% for case_study_ref in case_study_slugs limit:2 %}
         {% assign case_study_slug = case_study_ref.slug %}
         {% assign case_study = nil %}
@@ -76,20 +76,19 @@
         {% endfor %}
         
         {% if case_study %}
-        <a href="{{ case_study.url | relative_url }}" class="NL_cases_card col-md-6"
-           title="Case Study: {{ case_study.title }}">
+        <a href="{{ case_study.url | relative_url }}" class="NL_cases_card col-lg-6">
             <div>
-                <div class="view view-info col-md-5">
+                <div class="view view-info" aria-hidden="true">
                     <img loading="lazy" decoding="async" class="view-img"
                          src="{{ case_study.img | prepend: site.baseurl | prepend: site.url }}"
-                         alt="{{ case_study.title }}"/>
+                         alt=""/>
                     <div class="mask">
-                        <img loading="lazy" decoding="async" alt="{{ site.title }}"
+                        <img loading="lazy" decoding="async" alt=""
                              src="{{ '/img/labs64-avatar-30x30.png' | prepend: site.baseurl | prepend: site.url }}"/>
                         <p>{{ case_study.title }}</p>
                     </div>
                 </div>
-                <div class="col-md-5 col-md-offset-1">
+                <div class="NL_case_text">
                     <h3>{{ case_study.title }}</h3>
                     <p>{{ case_study.description }}</p>
                 </div>

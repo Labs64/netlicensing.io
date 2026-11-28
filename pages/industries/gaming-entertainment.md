@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-platform-sync.png' | prepend: site.baseurl | prepend: site.url }}" alt="Cross-Platform Fragmentation"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-platform-sync.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Fragmented Entitlements Across Platforms</h3>
                 <p>Players expect purchases, passes, and premium access to follow their account across devices. When each storefront or platform keeps separate entitlement records, consistency becomes custom backend work.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-dlc-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt="DLC & Season Pass Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-dlc-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>DLC Lifecycle Management at Scale</h3>
                 <p>Each DLC pack, expansion, season pass, or live-event ticket can have its own release date, price, region, and expiry window. A unified entitlement layer keeps content access explicit.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-session-control.png' | prepend: site.baseurl | prepend: site.url }}" alt="Session Monetisation"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-session-control.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Concurrent Sessions Need Clear Limits</h3>
                 <p>Cloud gaming, streaming entertainment, and live-event access need session limits that start, renew, and expire cleanly. Hard-coding those limits into game servers creates maintenance work with every new format.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-account-sharing.png' | prepend: site.baseurl | prepend: site.url }}" alt="Piracy & Account Sharing"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-gaming-account-sharing.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Account Sharing Blurs Paid Access</h3>
                 <p>Without concurrent session enforcement, one premium account can be used far beyond its intended access level. Floating limits help protect paid access while preserving legitimate multi-device use cases.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>One Validation Layer for Every Game Monetisation Model</h2>
             <span>Use NetLicensing for session concurrency control, DLC and season-pass entitlements, premium content access, and cross-platform validation.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=gaming-entertainment"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=gaming-entertainment" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

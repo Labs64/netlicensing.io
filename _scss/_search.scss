@@ -58,3 +58,14 @@
 picture {
   display: contents;
 }
+
+// The box on /blog/ and the 404 page keeps a side margin on phones.
+.NL_search_box {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+// Results at a readable line length.
+.NL_search_results {
+  max-width: 76ch;
+}

@@ -5,6 +5,13 @@
 (function () {
   'use strict';
 
+  // Examples that scroll sideways can be reached and scrolled with the keyboard.
+  [].forEach.call(document.querySelectorAll('.NL_start_code pre'), function (pre) {
+    if (pre.scrollWidth > pre.clientWidth) {
+      pre.tabIndex = 0;
+    }
+  });
+
   if (!navigator.clipboard) {
     return;
   }

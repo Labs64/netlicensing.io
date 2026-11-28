@@ -185,6 +185,19 @@
   }
 }
 
+// Home page only (/documentation/ reuses the cards): its titles fit on one line, so drop the shared
+// two-line reserve. The hover effect pulls title and text 20px together at rest; 28px leaves 8px.
+.NL_home_proof:not(.NL_integrator_cards) {
+  &.NL_industry_problem_row figure.hover_effect h3 {
+    min-height: 0;
+    margin-bottom: 0;
+  }
+
+  .NL_feature p:not(.NL_home_link) {
+    padding-top: 28px;
+  }
+}
+
 // Licensing models and industries as a set of links.
 .NL_home_chips {
   display: flex;
@@ -257,7 +270,7 @@
   }
 }
 
-@media (min-width: 992px) {
+@media (min-width: 768px) {
   .NL_home_examples > div {
     width: 33.333333%;
   }
@@ -295,6 +308,19 @@
 
   &:hover {
     border-color: $brand-hover;
+  }
+}
+
+// Illustrated rows: a readable measure, and one centred column while they are stacked.
+.NL_home_section .NL_feature_story p {
+  max-width: 62ch;
+}
+
+@media (max-width: 991px) {
+  .NL_home_section .NL_feature_story > div {
+    max-width: 600px;
+    margin-right: auto;
+    margin-left: auto;
   }
 }
 

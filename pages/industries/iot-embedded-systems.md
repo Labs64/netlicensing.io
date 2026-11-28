@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-connectivity.png' | prepend: site.baseurl | prepend: site.url }}" alt="Intermittent Connectivity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-connectivity.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Connectivity You Can't Count On</h3>
                 <p>A field sensor that checks in hourly, a gateway cycling through a firmware update, or a controller in a low-signal location cannot depend on live license validation for every access decision.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-fleet-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt="Fleet-Scale Management"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-fleet-entitlements.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Entitlement Management at Fleet Scale</h3>
                 <p>When the installed base grows across sensors, gateways, edge controllers, meters, and appliances, manual key provisioning becomes hard to operate and harder to audit at renewal time.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-feature-activation.png' | prepend: site.baseurl | prepend: site.url }}" alt="Post-Sale Revenue Gap"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-feature-activation.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Hardware Revenue Ends Too Early</h3>
                 <p>Without a mechanism to unlock software features, expand capacity, or enable add-ons after deployment, connected hardware captures too little value from the installed base.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-firmware-protection.png' | prepend: site.baseurl | prepend: site.url }}" alt="Firmware Piracy Risk"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-iot-firmware-protection.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Firmware Cloning on Unauthorised Hardware</h3>
                 <p>Without device-bound licensing, firmware can be copied to unregistered units or unsupported hardware. Node-locked entitlements help ensure software operates on authorised devices.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Keep IoT Revenue Growing After Shipment</h2>
             <span>Use NetLicensing for hardware-bound licensing, over-the-air feature activation, offline validation, and fleet-scale entitlement management for embedded software.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=iot-embedded"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=iot-embedded" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

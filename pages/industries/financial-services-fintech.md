@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-audit-records.png' | prepend: site.baseurl | prepend: site.url }}" alt="Audit Trail Gaps"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-audit-records.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Access Gaps Create Audit Friction</h3>
                 <p>Financial software buyers often need clear records of who accessed which module, when, and under what entitlement. Spreadsheet-managed licenses make that evidence hard to assemble and harder to trust.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-role-access.png' | prepend: site.baseurl | prepend: site.url }}" alt="Access Control Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-role-access.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Fine-Grained Access Control at Scale</h3>
                 <p>Traders, risk analysts, compliance officers, support teams, and auditors may each need different module access. Those entitlements change with roles, organisational structure, and contract scope.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-entity-billing.png' | prepend: site.baseurl | prepend: site.url }}" alt="Multi-Entity Billing"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-entity-billing.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Separate Billing Per Entity</h3>
                 <p>A financial group spanning subsidiaries, funds, regions, or business units needs independent entitlement boundaries and usage tracking per entity, not one shared account that obscures cost allocation.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-commercial-rules.png' | prepend: site.baseurl | prepend: site.url }}" alt="Commercial Model Flexibility"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-fintech-commercial-rules.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Commercial Rules Change Faster Than Code</h3>
                 <p>Hard-coded license logic inside a fintech stack makes pricing, packaging, and access changes dependent on engineering releases. Externalising entitlements keeps the commercial model more adaptable.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Licensing Built for Financial Software Controls</h2>
             <span>Use NetLicensing for audit-friendly entitlement records, role-gated module access, and usage-based billing that can scale across entities and jurisdictions.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=financial-services"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=financial-services" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

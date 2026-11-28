@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-site-licence.png' | prepend: site.baseurl | prepend: site.url }}" alt="Site License Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-site-licence.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Campus Licenses Need Departmental Control</h3>
                 <p>Institutions may negotiate campus-wide agreements while departments and faculties need different seat pools, modules, or course access. Site licensing works best when central contracts still allow local entitlement control.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-semester-access.png' | prepend: site.baseurl | prepend: site.url }}" alt="Cohort-Based Access"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-semester-access.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Access Must Follow the Semester</h3>
                 <p>Learner entitlements often need to open on the first day of term and close after the final submission date, not at the end of a generic billing cycle. Academic access windows should be explicit and repeatable.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-seat-provisioning.png' | prepend: site.baseurl | prepend: site.url }}" alt="Seat Provisioning Overhead"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-seat-provisioning.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Seasonal Seat Churn Every Term</h3>
                 <p>Enrolments surge at the start of a semester and change again after exams, transfers, and graduation. Automated learner seat provisioning keeps access aligned with the current class roster.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-renewal-analytics.png' | prepend: site.baseurl | prepend: site.url }}" alt="Adoption Visibility"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-education-renewal-analytics.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Renewals Need Adoption Evidence</h3>
                 <p>Institutional renewals depend on usage evidence: active learners, course adoption, department activity, and seat utilisation. Without those records, procurement conversations become harder than they need to be.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Match Education Licenses to the Academic Calendar</h2>
             <span>Use NetLicensing for campus site licenses, cohort-bounded provisioning, learner seat management, and usage records that support institutional renewals.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=education"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=education" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

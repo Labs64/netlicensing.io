@@ -20,6 +20,12 @@
 
 .NL_banner_actions {
   margin-top: 24px;
+
+  // Narrow side padding keeps longer uppercase labels on one line.
+  .NL_button {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
 }
 
 // The banner span links sit on the orange stage: white with the dotted underline.
@@ -31,6 +37,11 @@
   &:hover {
     color: $brand-light;
   }
+}
+
+// Even lines in a banner lede (the span is inline, so the block around it is balanced).
+.NL_banner_balance {
+  text-wrap: balance;
 }
 
 // A single centred button under a closing call to action.
@@ -56,6 +67,16 @@
   > .NL_feature {
     float: none;
   }
+
+  // Body text colour: the shared card grey (#777) is just under 4.5:1 on white.
+  .NL_feature p {
+    color: $text-dark;
+  }
+}
+
+// The rows behind "Show more features" continue the grid above.
+.NL_feature_grid_more {
+  padding-top: 0;
 }
 
 // Licensing models: a short guide line above the filters and a plan + guide line per card.
@@ -64,6 +85,28 @@
   margin: 0 auto 20px;
   text-align: center;
   text-wrap: balance;
+}
+
+// Filters: umber text (the orange on apricot was 3:1), ember stays on the border.
+ul#filterOptions > li > a,
+ul#filterOptions > li.active > a {
+  color: $brand-primary;
+}
+
+@media (max-width: 767px) {
+  ul#filterOptions > li > a {
+    min-width: 0;
+    margin: 4px;
+    padding: 10px 16px;
+  }
+}
+
+// Stacked cards take their own height, so long descriptions can't run into the next one.
+@media (max-width: 767px) {
+  ul.NL_licensing_models li.item {
+    height: auto;
+    min-height: 450px;
+  }
 }
 
 ul.NL_licensing_models li.item p {
@@ -125,33 +168,230 @@ ul.NL_licensing_models li.item p {
   text-align: center;
 }
 
-// Contact: four routes before the form, as plain text columns.
-.NL_contact_routes {
-  max-width: 1200px;
-  padding: 0 15px;
-  margin: 0 auto;
-
-  > div {
-    margin-bottom: 16px;
-  }
-
-  h2 {
-    margin: 0 0 8px;
-    font-size: 18px;
-    line-height: 24px;
-    color: $brand-primary;
-    text-align: left;
-  }
-
-  p {
-    margin-bottom: 6px;
-    text-align: left;
-  }
-}
-
 @media (max-width: 767px) {
   .NL_cta_group .NL_button,
   .NL_banner_actions .NL_button {
     width: 100%;
+  }
+}
+
+// Shared feature cards: body text colour, since the card grey (#777) is just under 4.5:1 on white.
+.NL_industry_problem_row .NL_feature p {
+  color: $text-dark;
+}
+
+// Illustrated zig-zag rows (enterprise, industry, membership and affiliate pages).
+.cbp-so-scroller article.cbp-so-side {
+  h2 {
+    margin-bottom: 8px;
+  }
+
+  // The scroller shrinks its font below 1176px, which left lists and plain links about 9px high.
+  a,
+  li {
+    font-size: 15px;
+    line-height: 28px;
+  }
+
+  // Lists follow their column's alignment without stray bullets on the far side.
+  &.cbp-so-side-left ul {
+    padding-left: 0;
+    list-style-position: inside;
+  }
+}
+
+// Illustrations stay inside their column.
+.cbp-so-scroller .cbp-so-side img {
+  max-width: 100%;
+  height: auto;
+}
+
+// Stacked rows read left to right, whichever side the text sits on from tablets up.
+@media (max-width: 41.125em) {
+  .cbp-so-scroller article.cbp-so-side,
+  .cbp-so-scroller article.cbp-so-side h2 {
+    text-align: left;
+  }
+
+  .cbp-so-scroller article.cbp-so-side.cbp-so-side-left ul {
+    padding-left: 20px;
+    list-style-position: outside;
+  }
+}
+
+// For integrators: usage scenarios, a readable paragraph above each diagram.
+.NL_scenario {
+  > p {
+    float: none;
+    max-width: 72ch;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .image img {
+    width: 70%;
+    height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  // The diagrams carry small labels: keep them readable and let the reader scroll sideways.
+  .NL_scenario .image {
+    overflow-x: auto;
+    padding: 0 15px;
+
+    img {
+      width: 640px;
+      max-width: none;
+    }
+  }
+
+  // A taller touch area around the card links, without moving their underline.
+  .NL_integrator_cards .NL_home_link a,
+  .NL_home_more_link a {
+    position: relative;
+
+    &::after {
+      position: absolute;
+      top: -12px;
+      right: -4px;
+      bottom: -12px;
+      left: -4px;
+      content: "";
+    }
+  }
+}
+
+// Feature cards of unequal height still line up in rows.
+@media (min-width: 768px) {
+  .NL_industry_problem_row {
+    display: flex;
+    flex-wrap: wrap;
+
+    &::before,
+    &::after {
+      display: none;
+    }
+  }
+}
+
+// Case study cards (industry pages, /case-studies/, related list): picture beside the text,
+// the card growing with it.
+.NL_case_cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  &::before,
+  &::after {
+    display: none;
+  }
+
+  a.NL_cases_card {
+    display: flex;
+
+    > div {
+      display: flex;
+      gap: 15px;
+      align-items: flex-start;
+    }
+  }
+
+  .view {
+    flex: none;
+    margin-right: 0;
+  }
+
+  > h2 {
+    width: 100%;
+  }
+
+  .NL_case_text {
+    flex: 1;
+    min-width: 0;
+    padding: 0 15px 12px 0;
+  }
+
+  // Full width below the wide desktop grid, at a readable line length.
+  @media (max-width: 1199px) {
+    a.NL_cases_card {
+      width: 100%;
+      max-width: 760px;
+    }
+  }
+
+  // Phones: a thumbnail beside the title, the description underneath at full width.
+  @media (max-width: 767px) {
+    a.NL_cases_card > div {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 0 12px;
+      align-items: center;
+      padding: 8px 0;
+    }
+
+    .view,
+    .view img.view-img {
+      width: 96px;
+      height: 81px;
+    }
+
+    // The hover cover has no use on touch screens.
+    .view .mask {
+      display: none;
+    }
+
+    a.NL_cases_card:hover .view-info img.view-img {
+      transform: none;
+    }
+
+    .NL_case_text {
+      display: contents;
+
+      h3 {
+        margin: 0;
+        padding-right: 12px;
+        text-align: left;
+      }
+
+      p {
+        grid-column: 1 / -1;
+        margin: 8px 0 0;
+        padding: 0 12px;
+        text-align: left;
+      }
+    }
+  }
+}
+
+// Journal: the card grid is as wide as its columns (400px cards, 10px gutter), so it stays centred.
+section#articles {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (max-width: 1229px) {
+  section#articles {
+    max-width: 810px;
+  }
+}
+
+@media (max-width: 819px) {
+  section#articles {
+    max-width: 400px;
+  }
+}
+
+// Articles: a readable line length, and no justified gaps on phones.
+.NL_post .post-content {
+  max-width: 76ch;
+}
+
+@media (max-width: 767px) {
+  .post-content p,
+  .NL_case_study {
+    text-align: left;
   }
 }

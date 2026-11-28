@@ -16,9 +16,9 @@ no-cache: true
         <div class="NL_home_actions">
             <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_home&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_home&amp;utm_content=hero-signup"
                class="NL_button button_main NL_light_btn NL_cta_primary" role="button"><i class="fa fa-user-plus"></i>Sign Up Free</a>
-            <div id="live-demo"><a href="/demo-optin/" class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-eye"></i>Live Demo</a></div>
+            <div id="live-demo"><a href="{{ '/demo-optin/' | relative_url }}" class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-eye"></i>Live Demo</a></div>
         </div>
-        <p class="NL_cta_note">No credit card required &middot; <span id="getting-started"><a href="/getting-started/">Getting Started &rarr;</a></span></p>
+        <p class="NL_cta_note">No credit card required &middot; <span id="getting-started"><a href="{{ '/getting-started/' | relative_url }}">Getting Started &rarr;</a></span></p>
     </div>
     <figure class="col-md-4 NL_home_call">
         <figcaption>One call tells your product what a customer may use</figcaption>
@@ -31,7 +31,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
   "expires": "2027-11-30T09:00:00.000Z"
 }
 {% endhighlight %}
-        <small>Simplified example. <a href="/getting-started/#validate">See the full request and response</a></small>
+        <small>Simplified example. <a href="{{ '/getting-started/#validate' | relative_url }}">See the full request and response</a></small>
     </figure>
 </div>
 
@@ -119,7 +119,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
         <img loading="lazy" decoding="async" src="{{ '/img/netlicensing-landing-shop.png' | relative_url }}" alt="">
     </div>
     <div class="col-md-5">
-        <h3>Reduce Your E-Commerce Complexity</h3>
+        <h3>Reduce Your E-&#8288;Commerce Complexity</h3>
         <p>The integrated NetLicensing Shop gives customers an online purchase that matches your licensing models. With PayPal and Stripe, they pay in their preferred currency.</p>
         <p><a href="{{ '/pricing/' | relative_url }}">Plans and pricing &rarr;</a></p>
     </div>

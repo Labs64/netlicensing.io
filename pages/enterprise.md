@@ -26,13 +26,9 @@ sitemap:
     <div class="col-md-8 col-md-offset-2 NL_about_page">
         <h1>Software Licensing Built for Enterprise Requirements</h1>
         <span>Run NetLicensing on your own infrastructure or in a dedicated environment we operate. A contractual SLA backs it, and a technical manager guides your rollout.</span>
-        <div class="row">
-            <div class="col-md-4 col-md-offset-2">
-                <a href="/contact/?utm_source=netlicensing.io_enterprise&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_enterprise&amp;utm_content=enterprise-hero"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-calendar"></i>Book a call</a>
-            </div>
-            <div class="col-md-4">
-                <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener" class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-sliders"></i>Describe your setup</a>
-            </div>
+        <div class="NL_banner_actions">
+            <a href="/contact/?utm_source=netlicensing.io_enterprise&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_enterprise&amp;utm_content=enterprise-hero"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-calendar"></i>Book a call</a>
+            <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener" class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-sliders"></i>Describe your setup</a>
         </div>
     </div>
 </div>
@@ -45,37 +41,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/different_hosting_options.png' | prepend: site.baseurl | prepend: site.url }}" alt="Self-hosted or dedicated"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/different_hosting_options.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Your Infrastructure or Ours</h3>
                 <p>Self-host with Docker Compose or Kubernetes, or let us operate a dedicated environment for you.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/service_level_agreement.png' | prepend: site.baseurl | prepend: site.url }}" alt="Service Level Agreement"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/service_level_agreement.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Uptime in Writing</h3>
                 <p>A monthly uptime commitment with service credits, set out in our <a href="https://www.labs64.com/legal/terms-of-service/netlicensing/service-level-agreement-1-1/" target="_blank" rel="noopener">Service Level Agreement</a>.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/security_encryption.png' | prepend: site.baseurl | prepend: site.url }}" alt="Security and access"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/security_encryption.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Security and Control</h3>
                 <p>Single sign-on through standards such as OpenID Connect, and an audit log of admin changes. Managed hosting stays in the EU, on AWS in Ireland.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/netlicensing_enterprise.png' | prepend: site.baseurl | prepend: site.url }}" alt="Dedicated technical manager"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/netlicensing_enterprise.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>A Named Expert on Your Side</h3>
                 <p>A dedicated technical manager for your rollout, phone support, and consulting, tutoring and migration support at every stage.</p>
             </figcaption>
@@ -156,7 +152,7 @@ sitemap:
     <div class="col-md-15 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/consulting_services.png' | prepend: site.baseurl | prepend: site.url }}" alt="Scoping call"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/consulting_services.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>1. Scoping call</h3>
                 <p>We talk through your products, customers and deployment model. To prepare, you can fill in the <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener">Individual Setup questionnaire</a>.</p>
             </figcaption>
@@ -165,7 +161,7 @@ sitemap:
     <div class="col-md-15 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/easy_setup_and_integration.png' | prepend: site.baseurl | prepend: site.url }}" alt="Technical pilot"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/easy_setup_and_integration.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>2. Technical pilot</h3>
                 <p>Try all features free for 30 days, no credit card required. We answer your architecture and integration questions.</p>
             </figcaption>
@@ -174,7 +170,7 @@ sitemap:
     <div class="col-md-15 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/escrow.png' | prepend: site.baseurl | prepend: site.url }}" alt="Security and legal review"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/escrow.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>3. Security and legal review</h3>
                 <p>Your security and legal teams review the SLA, terms and hosting. We answer their technical questions.</p>
             </figcaption>
@@ -183,7 +179,7 @@ sitemap:
     <div class="col-md-15 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/integrated_payment_services.png' | prepend: site.baseurl | prepend: site.url }}" alt="Offer and contract"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/integrated_payment_services.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>4. Offer and contract</h3>
                 <p>Limits, deployment and services are agreed per deal. Custom development, priority feature requests and migration from your current licensing system are scoped and priced separately, so you only pay for what you need.</p>
             </figcaption>
@@ -192,7 +188,7 @@ sitemap:
     <div class="col-md-15 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/availability.png' | prepend: site.baseurl | prepend: site.url }}" alt="Rollout"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/availability.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>5. Rollout</h3>
                 <p>Your technical manager guides you all the way to go-live.</p>
             </figcaption>
@@ -206,17 +202,9 @@ sitemap:
             <h2>Let's Plan Your Enterprise Rollout</h2>
             <span>Tell us about your products, customers and deployment. We will come back with an Enterprise setup that fits.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="/contact/?utm_source=netlicensing.io_enterprise&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_enterprise&amp;utm_content=enterprise-closing"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-calendar"></i>Book a call
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener" class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-sliders"></i>Describe your setup
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="/contact/?utm_source=netlicensing.io_enterprise&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_enterprise&amp;utm_content=enterprise-closing"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn"><i class="fa fa-calendar"></i>Book a call</a>
+                <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener" class="NL_button button_main NL_dark_btn"><i class="fa fa-sliders"></i>Describe your setup</a>
             </div>
             <p class="NL_cta_footnote">
                 Smaller setup? <a href="/pricing/">Premium includes {{ plan_products.premium }} products and {{ plan_customers.premium }} customers, with customer packs if you need more.</a>

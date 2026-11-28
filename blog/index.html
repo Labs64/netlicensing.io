@@ -20,7 +20,7 @@ use_packery: true
 </div>
 
 <div class="row">
-    <div class="col-md-6 col-md-offset-3 NL_block">{% include search-form.html %}</div>
+    <div class="col-md-6 col-md-offset-3 NL_block NL_search_box">{% include search-form.html %}</div>
 </div>
 
 <section id="articles" class="js-packery" data-packery-options='{ "itemSelector": ".card", "gutter": 10 }'>
@@ -28,9 +28,9 @@ use_packery: true
     {% if post.layout == 'post' %}
     <div class="card radius shadowDepth1">
         <div class="card__image border-tlr-radius">
-            <a href="{{ site.baseurl }}{{ post.url }}" title="{{ post.title }}">
+            <a href="{{ site.baseurl }}{{ post.url }}" tabindex="-1" aria-hidden="true">
                 <picture>{% include webp-source.html image=post.image.url %}<img src="{% if post.image.url %}{{ post.image.url }}{% else %}{{ site.blog_placeholder_image }}{% endif %}"
-                     alt="{{ post.title }}" class="border-tlr-radius" loading="lazy"></picture>
+                     alt="" class="border-tlr-radius" loading="lazy"></picture>
             </a>
         </div>
         <div class="card__content card__padding">

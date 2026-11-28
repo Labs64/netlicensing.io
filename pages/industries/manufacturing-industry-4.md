@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-airgap.png' | prepend: site.baseurl | prepend: site.url }}" alt="Disconnected Environments"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-airgap.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>No Internet on the Production Floor</h3>
                 <p>PLCs, HMIs, and production line controllers often operate without internet access by design. License validation that requires a live connection can block access in environments built to stay isolated.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-machine-identity.png' | prepend: site.baseurl | prepend: site.url }}" alt="Device Proliferation"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-machine-identity.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Thousands of Machines, No Common Identity</h3>
                 <p>Each embedded controller, edge gateway, and HMI can have a unique hardware configuration. Tracking entitlements manually across heterogeneous industrial devices is slow, error-prone, and difficult to audit.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-feature-activation.png' | prepend: site.baseurl | prepend: site.url }}" alt="Feature Upsell Friction"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-feature-activation.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Premium Features Locked Behind On-Site Visits</h3>
                 <p>Machine software often ships with premium modules already present but disabled. Enabling diagnostics, higher throughput, or remote monitoring should not require a service visit, USB dongle, or manual key exchange.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-usage-telemetry.png' | prepend: site.baseurl | prepend: site.url }}" alt="Usage Blind Spots"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-usage-telemetry.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Limited Signal From the Installed Base</h3>
                 <p>OEMs need to know which licensed features customers use, which modules sit dormant, and where upgrades make sense. Entitlement-linked usage records support better pricing and expansion conversations.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Turn Industrial Software Into Post-Sale Revenue</h2>
             <span>Use NetLicensing for hardware-locked licensing, remote feature activation, offline validation, and air-gapped support across manufacturing and Industry 4.0 environments.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=manufacturing"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=manufacturing" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

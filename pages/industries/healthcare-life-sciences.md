@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-privacy-token.png' | prepend: site.baseurl | prepend: site.url }}" alt="Patient Data Exposure"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-privacy-token.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>PHI and PII Should Stay Out of License Checks</h3>
                 <p>If license validation requests carry practitioner IDs or patient-context data, every check expands the information handled by the entitlement layer. Tokenised identifiers help reduce that exposure.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-access-records.png' | prepend: site.baseurl | prepend: site.url }}" alt="Audit Readiness"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-access-records.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Incomplete Logs Slow Quality Reviews</h3>
                 <p>Quality, security, and regulatory reviews often require records of who accessed which software module, when, and under which license. Missing entitlement logs make those reviews slower and more manual.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-offline-validation.png' | prepend: site.baseurl | prepend: site.url }}" alt="Air-Gapped Environments"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-offline-validation.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Clinical Environments May Run Offline</h3>
                 <p>Hospital networks, imaging systems, and clinical lab instruments often operate in isolated environments with restricted outbound internet access. Cloud-dependent license checks can create avoidable deployment risk.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-deployments.png' | prepend: site.baseurl | prepend: site.url }}" alt="Complex Deployment Models"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-healthcare-deployments.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>One Product, Many Deployment Contexts</h3>
                 <p>The same software may run on-premises in a hospital, in a private cloud for a health system, or embedded in a regulated medical device. Licensing needs to adapt without fragmenting the product.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Licensing Built for Clinical Deployment Constraints</h2>
             <span>Use NetLicensing for privacy-aware identifiers, structured entitlement records, and offline license validation across healthcare and life sciences software deployments.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=healthcare"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=healthcare" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

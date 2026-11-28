@@ -43,23 +43,25 @@ sitemap:
 <div class="row NL_block">
     <div class="col-md-12">
         <p class="NL_models_note">Filter by what the license limits. Each model shows the lowest plan that includes it; <a href="{{ '/pricing/' | relative_url }}">compare plans</a>.</p>
-        <ul id="filterOptions">
-            <li class="active"><a href="" class="NL_button button_main NL_orange_btn" id="all">All</a></li>
-            <li><a href="" class="NL_button button_main NL_orange_btn" id="time">Time</a></li>
-            <li><a href="" class="NL_button button_main NL_orange_btn" id="volume">Volume</a></li>
-            <li><a href="" class="NL_button button_main NL_orange_btn" id="feature">Feature</a></li>
-            <li><a href="" class="NL_button button_main NL_orange_btn" id="user">User</a></li>
-            <li><a href="" class="NL_button button_main NL_orange_btn" id="concurrent">Concurrent</a></li>
+        <ul id="filterOptions" aria-label="Filter licensing models">
+            <li class="active"><a href="#" class="NL_button button_main NL_orange_btn" id="all" role="button" aria-pressed="true">All</a></li>
+            <li><a href="#" class="NL_button button_main NL_orange_btn" id="time" role="button" aria-pressed="false">Time</a></li>
+            <li><a href="#" class="NL_button button_main NL_orange_btn" id="volume" role="button" aria-pressed="false">Volume</a></li>
+            <li><a href="#" class="NL_button button_main NL_orange_btn" id="feature" role="button" aria-pressed="false">Feature</a></li>
+            <li><a href="#" class="NL_button button_main NL_orange_btn" id="user" role="button" aria-pressed="false">User</a></li>
+            <li><a href="#" class="NL_button button_main NL_orange_btn" id="concurrent" role="button" aria-pressed="false">Concurrent</a></li>
           </ul>
 
+          <h2 class="sr-only">All Licensing Models</h2>
           <ul class="NL_licensing_models">
             {% for licensingmodel in site.data.licensingmodels %}
                 {% if licensingmodel.name %}
-                    <li class="item col-md-4" data-id="id-{{ forloop.index }}" data-type="{{ licensingmodel.tags | join: ' '}}">
-                        <a href="{{ licensingmodel.url }}" title="Licensing Model: {{ licensingmodel.name }}">
-                          <img loading="lazy" decoding="async" alt="{{ licensingmodel.name }}" title="Licensing Model: {{ licensingmodel.name }}" src="{{ licensingmodel.img | prepend: site.baseurl | prepend: site.url }}"/>
+                    <li class="item col-md-4 col-sm-6" data-id="id-{{ forloop.index }}" data-type="{{ licensingmodel.tags | join: ' '}}">
+                        {%- comment %} The picture repeats the title link, so it is skipped by keyboard and screen readers. {% endcomment %}
+                        <a href="{{ licensingmodel.url }}" tabindex="-1" aria-hidden="true">
+                          <img loading="lazy" decoding="async" alt="" src="{{ licensingmodel.img | prepend: site.baseurl | prepend: site.url }}"/>
                         </a>
-                        <a href="{{ licensingmodel.url }}" title="Licensing Model: {{ licensingmodel.name }}"><h3>{{ licensingmodel.name }}</h3></a>
+                        <a href="{{ licensingmodel.url }}"><h3>{{ licensingmodel.name }}</h3></a>
                         <p class="NL_licensing_model_aliases">
                             {{ licensingmodel.aliases | join: ', ' }}
                         </p>

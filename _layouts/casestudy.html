@@ -10,10 +10,10 @@ layout: default
     </div>
 
     <div class="row">
+        <h2 class="sr-only">About This Example</h2>
         <div class="col-md-3 col-md-offset-1 NL_case_facts">
 
-            <div class="NL_case_img" style="background-image:url({{ page.img | prepend: site.baseurl | prepend: site.url }})"
-                 alt="{{ page.title }}" title="{{ page.title }}"></div>
+            <div class="NL_case_img" style="background-image:url({{ page.img | prepend: site.baseurl | prepend: site.url }})" aria-hidden="true"></div>
 
             <h3>Case Facts</h3>
             {% if page.company %}

@@ -19,9 +19,9 @@ sitemap:
     - /img/netlicensing-promo-01.png
 ---
 <div class="row NL_banner">
-    <div class="col-md-6 col-md-offset-3 NL_about_page">
+    <div class="col-md-6 col-md-offset-3 NL_about_page NL_banner_balance">
         <h1>NetLicensing FREE Demo</h1>
-        <span>Get a closer look at NetLicensing and see how it can help you to<br/>monetize your digital products and services.</span>
+        <span>Get a closer look at NetLicensing and see how it can help you to monetize your digital products and services.</span>
     </div>
 </div>
 

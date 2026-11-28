@@ -795,3 +795,15 @@ $plan-cta-height: 108px;
     border-radius: 8px;
   }
 }
+
+// Closing buttons sit together: the group spaces them, so drop the single-button auto margins.
+.NL_cta_center.NL_cta_group .NL_button {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .NL_picker_card .NL_picker_reset {
+    min-height: 44px;
+    padding: 0 8px;
+  }
+}

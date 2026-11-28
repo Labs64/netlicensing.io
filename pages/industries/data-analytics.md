@@ -44,37 +44,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-consumption.png' | prepend: site.baseurl | prepend: site.url }}" alt="Usage-Revenue Mismatch"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-consumption.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Power Users Consume Like Enterprise Accounts</h3>
                 <p>An analyst running scheduled exports, warehouse scans, and dashboard refreshes creates a different cost profile than an occasional viewer. Usage-based licensing helps connect query consumption to revenue.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt="Metering Complexity"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Metering Across Distributed Systems</h3>
                 <p>Tracking queries, rows scanned, API calls, and generated reports across services and pipelines requires a consistent entitlement model, not a billing afterthought bolted onto the query layer.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-quota.png' | prepend: site.baseurl | prepend: site.url }}" alt="Multi-Dimensional Gating"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-quota.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Limits Span Multiple Dimensions</h3>
                 <p>Analytics plans often cap seats, workspaces, data sources, query volume, and concurrency at the same time. Multi-dimensional entitlements keep those limits clear and enforceable per customer.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-upgrade.png' | prepend: site.baseurl | prepend: site.url }}" alt="Self-Serve Upgrade Friction"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-data-upgrade.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Upgrade Friction Blocks Active Work</h3>
                 <p>When a customer hits a query, row, or capacity limit during active analysis, a manual sales process interrupts the workflow. Self-serve capacity upgrades keep expansion revenue close to the moment of need.</p>
             </figcaption>
@@ -153,19 +153,9 @@ sitemap:
             <h2>Turn Analytics Consumption Into Measurable Revenue</h2>
             <span>Use NetLicensing to match pricing to data usage, enforce multi-dimensional quotas, and let customers self-serve capacity upgrades when demand grows.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=data-analytics"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=data-analytics" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

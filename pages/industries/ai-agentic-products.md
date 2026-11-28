@@ -45,37 +45,37 @@ sitemap:
 </div>
 
 <div class="row NL_industry_problem_row">
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-usage-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt="Unpredictable Usage"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-usage-metering.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Unpredictable Usage and Cost</h3>
                 <p>Agent workloads are bursty by nature: one workflow may call multiple tools, models, and retrieval systems. Pricing needs to reflect real usage without forcing every model change into billing code.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-agent-attribution.png' | prepend: site.baseurl | prepend: site.url }}" alt="Lack of Entitlement Visibility"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-agent-attribution.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>No Per-Agent Cost Attribution</h3>
                 <p>When multiple agents share one customer account, aggregate usage hides which workflow consumed which resources. Cost allocation, quota enforcement, and anomaly review all need per-agent entitlement context.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-privacy-tokens.png' | prepend: site.baseurl | prepend: site.url }}" alt="Data Privacy Exposure"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-privacy-tokens.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Raw Identifiers in Usage Events</h3>
                 <p>Entitlement checks should not require raw customer or user identifiers in every AI usage event. Tokenised licensee references help reduce personal data exposure while keeping usage traceable.</p>
             </figcaption>
         </figure>
     </div>
-    <div class="col-md-3 NL_feature">
+    <div class="col-md-3 col-sm-6 NL_feature">
         <figure class="hover_effect">
             <figcaption>
-                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-model-pricing.png' | prepend: site.baseurl | prepend: site.url }}" alt="Model Lock-in Coupling"/>
+                <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-model-pricing.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Pricing Coupled to Model Logic</h3>
                 <p>When pricing rules live inside orchestration or inference code, packaging changes compete with model work. Decoupled entitlements let commercial teams test quotas, tiers, and overages independently.</p>
             </figcaption>
@@ -154,19 +154,9 @@ sitemap:
             <h2>Monetise AI Usage Without Rebuilding Billing</h2>
             <span>Use NetLicensing to meter tokens, attribute agent usage, and enforce quotas while keeping AI orchestration focused on product behaviour.</span>
 
-            <div class="row NL_cta_row">
-                <div class="col-sm-4 col-sm-offset-2">
-                    <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=ai-agentic"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-rocket"></i>Start Building Free
-                    </a>
-                </div>
-                <div class="col-sm-4">
-                    <a href="/contact/"
-                       class="NL_button button_main NL_dark_btn NL_wide_btn">
-                        <i class="fa fa-comments"></i>Talk to an Expert
-                    </a>
-                </div>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=ai-agentic" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>
+                <a href="/contact/" class="NL_button button_main NL_dark_btn"><i class="fa fa-comments"></i>Talk to an Expert</a>
             </div>
         </div>
     </div>

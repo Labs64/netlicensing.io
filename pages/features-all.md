@@ -6,12 +6,11 @@ last_modified_at: 2026-11-28
 permalink: "/features-all/"
 prefetch:
 - /features/
-sitemap:
-  priority: 0.7
 tags:
 - features
 - FAQ
 sitemap:
+  priority: 0.7
   images:
    - /img/features/availability.png
    - /img/features/consulting_services.png
@@ -42,13 +41,14 @@ sitemap:
 </div>
 
 <div class="row">
+    <h2 class="sr-only">Platform Features</h2>
     <div class="NL_feature_grid">
         {% for feature in site.data.features %}
         {% if feature.show-default %}
-        <div class="col-md-3 NL_feature" id="feature-{{ feature.name | slugify }}">
+        <div class="col-md-3 col-sm-6 NL_feature" id="feature-{{ feature.name | slugify }}">
             <figure class="hover_effect">
                 <figcaption>
-                <img loading="lazy" decoding="async" src="{{ feature.icon | prepend: site.baseurl | prepend: site.url }}" alt="{{ feature.name }}"/>
+                <img loading="lazy" decoding="async" src="{{ feature.icon | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>
                 {{ feature.name }}
                 </h3>
@@ -61,13 +61,14 @@ sitemap:
         {% endfor %}
     </div>
 
-    <div id="showContent" class="col-md-12 content showContent">
+    <div id="showContent" class="content showContent">
+        <div class="NL_feature_grid NL_feature_grid_more">
         {% for feature in site.data.features %}
         {% unless feature.show-default %}
-        <div class="col-md-3 NL_feature" id="feature-{{ feature.name | slugify }}">
+        <div class="col-md-3 col-sm-6 NL_feature" id="feature-{{ feature.name | slugify }}">
             <figure class="hover_effect">
                 <figcaption>
-                <img loading="lazy" decoding="async" src="{{ feature.icon | prepend: site.baseurl | prepend: site.url }}" alt="{{ feature.name }}"/>
+                <img loading="lazy" decoding="async" src="{{ feature.icon | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>
                 {{ feature.name }}
                 </h3>
@@ -78,9 +79,10 @@ sitemap:
         </div>
         {% endunless %}
         {% endfor %}
+        </div>
     </div>
     <div class="col-md-12 NL_btn" >
-        <a id="load-features" href="/features/" class="NL_button button_main NL_dark_btn">Show fewer features</a>
+        <a id="load-features" href="{{ '/features/' | relative_url }}" class="NL_button button_main NL_dark_btn" aria-controls="showContent" aria-expanded="true">Show fewer features</a>
     </div>
 </div>
 

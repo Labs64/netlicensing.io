@@ -55,6 +55,7 @@
             }
 
             .zcwf_lblLeft .zcwf_col_fld input[type=text],
+            .zcwf_lblLeft .zcwf_col_fld input[type=email],
             .zcwf_lblLeft .zcwf_col_fld textarea {
                 width: 100%;
                 border: 1px solid #ccc;
@@ -89,7 +90,29 @@
             }
 
             .zcwf_lblLeft .zcwf_privacy {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-start;
                 padding: 6px;
+            }
+
+            /* Checkbox stays beside its sentence at every width; the error takes its own line. */
+            .zcwf_lblLeft .zcwf_privacy input[type=checkbox] {
+                width: 20px;
+                height: 20px;
+                margin: 2px 0 0;
+                accent-color: #7B2A10;
+            }
+
+            .zcwf_lblLeft .zcwf_privacy .zcwf_privacy_txt {
+                flex: 1;
+                min-width: 0;
+                margin-bottom: 0;
+                font-weight: 300;
+            }
+
+            .zcwf_lblLeft #privacyErr {
+                flex-basis: 100%;
             }
 
             .zcwf_lblLeft .wfrm_fld_dpNn {
@@ -191,6 +214,7 @@
             }
 
             .zcwf_lblLeft .zcwf_col_fld input[type=text]:focus,
+            .zcwf_lblLeft .zcwf_col_fld input[type=email]:focus,
             .zcwf_lblLeft .zcwf_col_fld textarea:focus {
                 border-color: #7B2A10;
                 outline: 2px solid rgba(123, 42, 16, .2);
@@ -240,6 +264,14 @@
                 .zcwf_lblLeft .zcwf_col_help {
                     width: 40%;
                 }
+
+                /* 16px stops iOS zooming into a focused field; 44px is a comfortable target. */
+                .zcwf_lblLeft .zcwf_col_fld input[type=text],
+                .zcwf_lblLeft .zcwf_col_fld input[type=email],
+                .zcwf_lblLeft .zcwf_col_fld textarea {
+                    min-height: 44px;
+                    font-size: 16px;
+                }
             }
         </style>
         <div class='zcwf_row wfrm_fld_dpNn'>
@@ -256,21 +288,21 @@
             <div class='zcwf_col_lab' style='font-size:16px; font-family: Roboto, Helvetica, Arial, sans-serif;'><label
                     for='First_Name'>First
                     Name</label></div>
-            <div class='zcwf_col_fld'><input type='text' id='First_Name' name='First Name' maxlength='40'>
+            <div class='zcwf_col_fld'><input type='text' id='First_Name' name='First Name' maxlength='40' autocomplete='given-name'>
                 <div class='zcwf_col_help'></div>
             </div>
         </div>
         <div class='zcwf_row'>
             <div class='zcwf_col_lab' style='font-size:16px; font-family: Roboto, Helvetica, Arial, sans-serif;'><label
                     for='Last_Name'>Last Name<span style='color:red;'>*</span></label></div>
-            <div class='zcwf_col_fld'><input type='text' id='Last_Name' name='Last Name' maxlength='80'>
+            <div class='zcwf_col_fld'><input type='text' id='Last_Name' name='Last Name' maxlength='80' autocomplete='family-name' aria-required='true'>
                 <div class='zcwf_col_help'></div>
             </div>
         </div>
         <div class='zcwf_row'>
             <div class='zcwf_col_lab' style='font-size:16px; font-family: Roboto, Helvetica, Arial, sans-serif;'><label
                     for='Email'>Email<span style='color:red;'>*</span></label></div>
-            <div class='zcwf_col_fld'><input type='text' ftype='email' id='Email' name='Email' maxlength='100'>
+            <div class='zcwf_col_fld'><input type='email' ftype='email' id='Email' name='Email' maxlength='100' autocomplete='email' aria-required='true'>
                 <div class='zcwf_col_help'></div>
             </div>
         </div>
@@ -278,14 +310,14 @@
             <div class='zcwf_col_lab' style='font-size:16px; font-family: Roboto, Helvetica, Arial, sans-serif;'><label
                     for='Company'>Company</label>
             </div>
-            <div class='zcwf_col_fld'><input type='text' id='Company' name='Company' maxlength='100'>
+            <div class='zcwf_col_fld'><input type='text' id='Company' name='Company' maxlength='100' autocomplete='organization'>
                 <div class='zcwf_col_help'></div>
             </div>
         </div>
         <div class='zcwf_row'>
             <div class='zcwf_col_lab' style='font-size:16px; font-family: Roboto, Helvetica, Arial, sans-serif;'><label
                     for='Description'>Message<span style='color:red;'>*</span></label></div>
-            <div class='zcwf_col_fld'><textarea id='Description' rows='4' name='Description'></textarea>
+            <div class='zcwf_col_fld'><textarea id='Description' rows='4' name='Description' aria-required='true'></textarea>
                 <div class='zcwf_col_help'></div>
             </div>
         </div>
@@ -296,18 +328,18 @@
                                 autocomplete='off' id='privacyTool' type='checkbox' name='privacyTool'
                                 onclick='disableErr()'></label></div>
                 </div>
-                <div class='dIB zcwf_privacy_txt'
+                <label for='privacyTool' class='dIB zcwf_privacy_txt'
                     style='font-size: 16px; font-family: Roboto, Helvetica, Arial, sans-serif; color: black;'>
-                    <div><span
+                    <span><span
                             style='color: rgb(81, 81, 81); font-family: Roboto, Helvetica, Arial, sans-serif; font-size: small; background-color: rgb(255, 255, 255);'>By
                             clicking <i>Send message</i>, you agree to our&nbsp;</span><a
                             href='https://www.labs64.com/legal/privacy-policy/' target='_blank'
                             style='box-sizing: border-box; background-color: rgb(255, 255, 255); color: rgb(123, 42, 16); text-decoration-line: none; border-bottom: 1px dotted rgb(123, 42, 16); font-family: Roboto, Helvetica, Arial, sans-serif; font-size: small;'>Privacy
                             Policy&nbsp;</a><span
                             style='color: rgb(81, 81, 81); font-family: Roboto, Helvetica, Arial, sans-serif; font-size: small; background-color: rgb(255, 255, 255);'>and
-                            that we contact you via email to respond to your request.</span></div>
-                </div>
-                <div id='privacyErr' style='font-size:12px;color:red;padding-left: 5px;visibility:hidden;'>Please accept our Privacy Policy</div>
+                            that we contact you via email to respond to your request.</span></span>
+                </label>
+                <div id='privacyErr' role='alert' style='font-size:12px;color:red;padding-left: 5px;visibility:hidden;'>Please accept our Privacy Policy</div>
             </div>
         </div>
         <div class='zcwf_row'>
@@ -315,7 +347,7 @@
             <div class='zcwf_col_fld'>
                 <div class='g-recaptcha' data-sitekey='6LcIo98ZAAAAALeb3e_vhqojLNdT0SJRTyo5aZUh' data-theme='light'
                     data-callback='rccallback' captcha-verified='false' id='recap'></div>
-                <div id='recapErr' style='font-size:12px;color:red;visibility:hidden;'>Captcha validation failed. If you
+                <div id='recapErr' role='alert' style='font-size:12px;color:red;visibility:hidden;'>Captcha validation failed. If you
                     are not a robot then please try again.</div>
             </div>
         </div>
@@ -419,7 +451,9 @@
 
                 if (!reCaptchaAlert()) { return false; }
                 document.querySelector('.crmWebToEntityForm .formsubmit').setAttribute('disabled', true);
-                gtag_report_conversion(window.location.href);
+                if (typeof gtag_report_conversion === 'function') {
+                    gtag_report_conversion(window.location.href);
+                }
             }
 
             function tooltipShow(el) {
