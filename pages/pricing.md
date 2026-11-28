@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Pricing"
-description: "NetLicensing pricing: a free Community plan, Basic and Premium billed annually, and Select for enterprise needs. Plans scale with the products and customers you license. 30-day Premium trial, no credit card."
+title: "Software Licensing Pricing"
+description: "NetLicensing pricing: a free Community plan, Basic and Premium billed annually, and Select for specific needs. 30-day Premium trial, no credit card."
 last_modified_at: 2026-11-28
 permalink: "/pricing/"
 tags:

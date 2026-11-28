@@ -1,6 +1,6 @@
 # NetLicensing
 
-> Labs64 NetLicensing is a Licensing-as-a-Service (LaaS) solution that provides an integrated, scalable, and cost-effective platform for software vendors and developers to manage product licenses online. It enables license delivery, activation, validation, and e-commerce without requiring vendors to build or maintain their own licensing infrastructure.
+> Labs64 NetLicensing is software license management delivered as a service (Licensing-as-a-Service, LaaS) for software vendors and developers. It covers license delivery, activation, validation and online sales without a license server of your own. EU-operated by Labs64 GmbH in Munich, Germany, and in service since 2010. It is made for companies that sell software; it is not a software asset management tool for tracking licenses a company has bought.
 
 NetLicensing is developed and operated by **Labs64 GmbH** (https://www.labs64.com), headquartered in Germany. The service is available at https://netlicensing.io and the management console at https://ui.netlicensing.io. It supports cloud (SaaS), managed (SaaS) and on-premise (self-hosted / enterprise) deployment options.
 
@@ -24,7 +24,7 @@ NetLicensing is an all-in-one licensing automation platform for digital products
 - **EU VAT Support**: Compliant EU VAT handling for customers in European markets (Basic plan and above).
 - **Client Libraries**: Open-source (Apache 2.0) client libraries for Java, C#/.NET, PHP, JavaScript/Node.js, Kotlin and C++. Other languages, such as Python, call the REST API directly or generate a client from the OpenAPI specification.
 - **NetLicensing MCP Server**: A Model Context Protocol (MCP) server that exposes the full NetLicensing REST API as tools consumable by AI assistants and LLM agents (Claude, GitHub Copilot, etc.). Enables AI-driven license management workflows directly from chat interfaces.
-- **AI Usage-Based Licensing**: Native support for AI/LLM workload monetization — token consumption, API call metering, prompt/completion quotas — using Pay-per-Use and Quota licensing models. Enables vendors to charge for AI agent interactions, LLM inference calls, and other consumption-based AI services.
+- **AI Usage-Based Licensing**: Vendors can sell AI usage (tokens, API calls, agent runs) as Pay-per-Use credits or limit it with quotas.
 
 ## Supported Licensing Models
 
@@ -82,13 +82,13 @@ Enterprise setup is supported by the Labs64 team. Contact sales at https://netli
 
 ## AI & Usage-Based Licensing
 
-NetLicensing is purpose-built for modern AI and consumption-driven monetization scenarios:
+How NetLicensing licenses AI and other usage-based products:
 
-- **Token / API call metering**: Use the **Pay-per-Use** or **Quota** licensing model to track and bill on AI token consumption, LLM API calls, inference requests, or prompt/completion pairs.
-- **Agentic AI entitlements**: Grant AI agents just-in-time, scoped, time-bound entitlements — preventing runaway resource consumption while supporting autonomous workflows.
-- **Seat-to-token migration**: Supports hybrid models that combine subscription base fees with consumption-based overages, helping software vendors transition from per-seat to per-token pricing.
+- **Token / API call metering**: With **Pay-per-Use**, customers buy credits; the vendor's application reports `usedQuantity` or reserves `reserveQuantity` on validation, and the response returns `remainingQuantity`. When it reaches zero, `valid` is false. **Quota** returns a fixed limit that the application enforces.
+- **Agents and workspaces**: Register each as its own licensee for separate licenses, quotas and credits (each counts towards the plan's customer limit).
+- **Seat-to-token migration**: A product can combine a Subscription module with a Pay-per-Use module, for example a base fee plus credit packs.
 - **Subscription tiers for AI products**: Use the **Pricing Table** model to define Free / Pro / Enterprise tiers for AI-powered services, with per-tier feature and quota limits.
-- **Real-time quota enforcement**: The validate endpoint returns live quota state (used vs. available), enabling in-product guardrails and usage dashboards.
+- **Guardrails in your product**: The validate response gives quota limits and remaining credits; your application decides what to block.
 
 Blog: [AI Chatbot Monetization with NetLicensing](https://netlicensing.io/blog/2024/11/20/ai-chatbot-monetization/)
 Blog: [From Seats to Tokens — AI-Driven Transformation of Enterprise Licensing](https://netlicensing.io/blog/2026/02/17/ai-transformation-from-seats-to-tokens/)
@@ -116,7 +116,7 @@ This allows product managers, developers, and support teams to manage licensing 
 - **Licensee**: A customer of the vendor; holds one or more licenses.
 - **License**: An actual license instance assigned to a Licensee, derived from a License Template.
 - **License Bundle**: A group of license templates offered together as a single package.
-- **Token**: A short-lived credential used for shop sessions (SHOP tokens) or API key scoping.
+- **Token**: A credential for shop sessions (SHOP tokens) or an API key with a role (APIKEY tokens).
 - **Transaction**: A record of a license acquisition or payment event.
 - **NetLicensing Agent**: A standalone module providing offline validation on customers' premises.
 
@@ -209,10 +209,10 @@ EBAC/FeBAC article: https://netlicensing.io/blog/2026/01/21/introducing-entitlem
 
 ## Key Pages
 
-- [Home](https://netlicensing.io/): Product overview, key benefits, use cases, testimonials.
+- [Home](https://netlicensing.io/): Product overview, checkable facts, key benefits, industries, example solutions and short answers to common questions.
 - [Features](https://netlicensing.io/features/): Full feature list — LaaS, licensing models, REST API, IoT, cross-platform, security, payment services, analytics, SLA, escrow.
 - [Licensing Models](https://netlicensing.io/licensing-models/): Interactive overview of all supported licensing models.
-- [Membership Management](https://netlicensing.io/membership-management/): Pricing plan creation, integration, publishing, and customer membership management.
+- [Membership Management](https://netlicensing.io/membership-management/): Membership management and pricing plans for B2B SaaS with the Pricing Table model: plan creation, embeddable pricing table, membership validation and member management.
 - [Getting Started](https://netlicensing.io/getting-started/): Step-by-step guide — configure product → validate customer → acquire licenses.
 - [For Integrators / Documentation](https://netlicensing.io/documentation/): Starting points (Getting Started, API Test Center with the demo account, REST API and OpenAPI reference), client libraries, MCP server, webhook notifications, offline validation, signed responses, NetLicensing Shop, integration guides and usage scenarios.
 - [Trust](https://netlicensing.io/trust/): Hosting, DPA, subprocessors, security measures, SLA, where to find security advisories (GitHub Security tab per repository; service advisories on request) and how to report an issue.

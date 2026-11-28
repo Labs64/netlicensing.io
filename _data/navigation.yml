@@ -29,11 +29,11 @@
       url: "/industries/developer-tools-platforms/"
 
     - title: "Financial Services & Fintech"
-      description: "Distribute compliant, audit-ready software with usage-based billing and full entitlement traceability"
+      description: "License financial software with module access per customer, usage-based credits and exportable license records"
       url: "/industries/financial-services-fintech/"
 
     - title: "Healthcare & Life Sciences"
-      description: "GDPR-native licensing with secure entitlement controls for medical software and clinical platforms"
+      description: "EU-operated licensing with offline validation for medical software and clinical platforms"
       url: "/industries/healthcare-life-sciences/"
 
     #- title: "Telecommunications & Network Software"

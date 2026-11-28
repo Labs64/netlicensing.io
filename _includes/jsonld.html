@@ -110,7 +110,7 @@
       "@id": "{{ home_url }}#software",
       "name": "{{ site.title }}",
       "url": "{{ home_url }}",
-      "description": {{ site.description | jsonify }},
+      "description": {{ seo_description | jsonify }},
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Software License Management (Licensing-as-a-Service)",
       "operatingSystem": "Web, Windows, macOS, Linux, Android, iOS",
@@ -130,6 +130,21 @@
   ]
 }
 </script>
+{% if is_home %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in site.data.homefaq %}
+    {
+      "@type": "Question",
+      "name": {{ item.question | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} }
+    }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>
+{% endif %}
 {% if page.url == '/pricing/' %}
 <script type="application/ld+json">
 {

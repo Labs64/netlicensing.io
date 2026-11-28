@@ -54,10 +54,6 @@
   }
 }
 
-.NL_home_close {
-  padding-bottom: 8px;
-}
-
 // Feature grid: the old inline 40px padding, with rows that line up.
 .NL_feature_grid {
   display: flex;
@@ -66,6 +62,13 @@
 
   > .NL_feature {
     float: none;
+  }
+
+  // One icon box, so titles line up even when an icon has another shape.
+  .NL_feature img {
+    width: 90px;
+    height: 74px;
+    object-fit: contain;
   }
 
   // Body text colour: the shared card grey (#777) is just under 4.5:1 on white.

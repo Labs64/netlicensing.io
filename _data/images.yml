@@ -566,6 +566,33 @@
   publisher: Labs64
   creditlink: https://netlicensing.io
 
+- id: auditflow
+  source: /img/features/auditflow.png
+  title: "AuditFlow"
+  caption: "NetLicensing Features - AuditFlow"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: Labs64
+  publisher: Labs64
+  creditlink: https://netlicensing.io
+
+- id: reporting
+  source: /img/features/reporting.png
+  title: "Reporting"
+  caption: "NetLicensing Features - Reporting"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: Labs64
+  publisher: Labs64
+  creditlink: https://netlicensing.io
+
+- id: labs64_io_ecosystem
+  source: /img/features/labs64_io_ecosystem.png
+  title: "Labs64.IO Ecosystem"
+  caption: "NetLicensing Features - Labs64.IO Ecosystem"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: Labs64
+  publisher: Labs64
+  creditlink: https://netlicensing.io
+
 - id: online_management_portal
   source: /img/features/online_management_portal.png
   title: "Online Licenses Management Portal"
