@@ -105,6 +105,44 @@
 
 .NL_holiday_halo {
   fill: url(#NL_holiday_glow);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity .25s ease-out, transform .25s ease-out;
+}
+
+.NL_holiday_halo_off {
+  opacity: 0;
+}
+
+// Only the round area around a bulb reacts to the pointer.
+.NL_holiday_hit {
+  fill: transparent;
+  pointer-events: all;
+}
+
+.NL_holiday_bulb {
+  cursor: pointer;
+
+  rect {
+    transition: fill .25s ease-out;
+  }
+
+  &:hover .NL_holiday_halo {
+    opacity: 1;
+    transform: scale(1.5);
+    animation: none;
+  }
+}
+
+// Switched on by the visitor (js/holiday.js).
+.NL_holiday_lit {
+  .NL_holiday_umber {
+    fill: $brand-cream;
+  }
+
+  .NL_holiday_halo_off {
+    opacity: 1;
+  }
 }
 
 .NL_holiday_socket,
