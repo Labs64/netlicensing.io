@@ -60,6 +60,8 @@ jobs:
           sys.exit(1 if bad else 0)
           PY
 
+      # The second --swap-urls rule: without it HTMLProofer reads "/page/#anchor" as the "/page" redirect
+      # stub (page.html), which has no anchors. It only touches root-relative links.
       - name: Check internal links and images (HTMLProofer)
         run: |
           bundle exec htmlproofer ./_site \
@@ -68,7 +70,7 @@ jobs:
             --allow-hash-href \
             --allow-missing-href \
             --ignore-urls "/^(?:mailto:|tel:)/,/^https?:\/\/(localhost|127\.0\.0\.1)/,/^\/wiki/,/netlicensing\.io\/wiki/,/NetLicensing-API/" \
-            --swap-urls "^https\://netlicensing.io:" \
+            --swap-urls "^https\://netlicensing.io:,^(/.*/|/)#:\1index.html#" \
             --ignore-files "/no-analytics/,/googled.*\.html/,/mywotd.*\.html/,/startupranking.*\.html/"
 
       - name: Check external links (informational)
@@ -81,7 +83,7 @@ jobs:
             --allow-missing-href \
             --ignore-urls "/^(?:mailto:|tel:)/" \
             --ignore-status-codes "0,403,429,999" \
-            --swap-urls "^https\://netlicensing.io:" \
+            --swap-urls "^https\://netlicensing.io:,^(/.*/|/)#:\1index.html#" \
             --typhoeus '{"connecttimeout": 10, "timeout": 30}' \
             2>&1 | tee /tmp/htmlproofer.log
           {
