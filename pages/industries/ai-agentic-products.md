@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "AI Product Licensing — Token Metering, Agent Entitlements & Usage-Based Billing"
-description: "Meter tokens, API calls, agent runs, and custom AI usage units with NetLicensing. Manage quotas, per-agent attribution, and entitlement checks outside the model layer."
+title: "AI Product Licensing & Token Metering"
+description: "Sell AI usage as credits or quotas: meter tokens, API calls and agent runs with NetLicensing, and check entitlements outside the model layer."
+last_modified_at: 2026-11-28
 permalink: "/industries/ai-agentic-products/"
 use_cbpscroller: true
 tags:
@@ -14,7 +15,6 @@ tags:
 - metered AI licensing
 - licensing software for AI products
 - agentic workflow billing
-- privacy-aware AI licensing
 - pay-per-token licensing
 - AI quota enforcement
 - LLM API entitlements
@@ -59,7 +59,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-agent-attribution.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>No Per-Agent Cost Attribution</h3>
-                <p>When multiple agents share one customer account, aggregate usage hides which workflow consumed which resources. Cost allocation, quota enforcement, and anomaly review all need per-agent entitlement context.</p>
+                <p>When multiple agents share one customer account, aggregate usage hides which workflow consumed which resources. Cost allocation and quota decisions need to know which agent or workspace did what.</p>
             </figcaption>
         </figure>
     </div>
@@ -68,7 +68,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-privacy-tokens.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Raw Identifiers in Usage Events</h3>
-                <p>Entitlement checks should not require raw customer or user identifiers in every AI usage event. Tokenised licensee references help reduce personal data exposure while keeping usage traceable.</p>
+                <p>Entitlement checks should not need raw customer or user identifiers. A licensee number you choose yourself keeps personal data out of the identifier.</p>
             </figcaption>
         </figure>
     </div>
@@ -77,7 +77,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/industry-ai-model-pricing.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Pricing Coupled to Model Logic</h3>
-                <p>When pricing rules live inside orchestration or inference code, packaging changes compete with model work. Decoupled entitlements let commercial teams test quotas, tiers, and overages independently.</p>
+                <p>When pricing rules live inside orchestration or inference code, packaging changes compete with model work. Decoupled entitlements let commercial teams change quotas, tiers, and credit packs independently.</p>
             </figcaption>
         </figure>
     </div>
@@ -90,7 +90,7 @@ sitemap:
     <div class="col-md-12 NL_container">
         <div class="col-md-6 col-md-offset-3 NL_container_text">
             <h2>Meter and Govern AI Usage Without Reworking the Model Layer</h2>
-            <span>NetLicensing connects AI usage events to flexible licensing models, helping teams manage metering, attribution, quotas, and access control through a dedicated entitlement layer.</span>
+            <span>Your application reports usage when it validates a customer. NetLicensing keeps the credit balance and answers what each customer may use.</span>
         </div>
     </div>
 </div>
@@ -105,7 +105,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Meter Tokens, Calls, Runs, or Outcomes</h2>
-                <span>Define billing units that match your AI product: tokens generated, API calls, agent invocations, documents processed, or any custom metric you track. Set budgets, quota thresholds, and overage rules without embedding price logic in the inference path.</span>
+                <span>Decide what one credit stands for: tokens, API calls, agent runs, or documents. Sell credit packs, report usage with <code>usedQuantity</code> or reserve it with <code>reserveQuantity</code>, and read <code>remainingQuantity</code> in the response. At zero, <code>valid</code> turns false until the customer buys more.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/pay-per-use">Learn about Pay-per-Use →</a>
             </article>
@@ -113,25 +113,25 @@ sitemap:
 
         <section class="cbp-so-section">
             <article class="cbp-so-side cbp-so-side-left">
-                <h2>Per-Agent Attribution and Usage History</h2>
-                <span>Record entitlement checks with timestamp, licensee context, and agent reference so usage can be attributed to specific agents, sessions, or customers. That history supports chargebacks, quota reviews, and anomaly investigation without custom reporting pipelines.</span>
+                <h2>Separate Balances per Agent or Workspace</h2>
+                <span>Register each agent or workspace as its own licensee to give it separate licenses, quotas and credits. Each one counts towards your plan's customer limit. Warning levels and webhook notifications tell your systems when a customer is running short.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/quota">Learn about Quota licensing →</a>
             </article>
             <figure class="cbp-so-side cbp-so-side-right">
                 <img loading="lazy" decoding="async" src="{{ '/img/netlicensing-industry-ai-agent-attribution.png' | prepend: site.baseurl | prepend: site.url }}"
-                     alt="Agent Usage Attribution" title="Agent Usage Attribution">
+                     alt="Separate Agent Entitlements" title="Separate Agent Entitlements">
             </figure>
         </section>
 
         <section class="cbp-so-section">
             <figure class="cbp-so-side cbp-so-side-left">
                 <img loading="lazy" decoding="async" src="{{ '/img/netlicensing-industry-ai-scoped-access.png' | prepend: site.baseurl | prepend: site.url }}"
-                     alt="Privacy by Design &amp; IAM-Scoped Keys" title="Privacy by Design &amp; IAM-Scoped Keys">
+                     alt="Role-Limited API Keys" title="Role-Limited API Keys">
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
-                <h2>Tokenised Identifiers and Scoped API Keys</h2>
-                <span>Replace customer identifiers with opaque references before they reach entitlement logs. Issue per-agent or per-workspace API keys with scoped entitlements, then rotate, revoke, or downgrade access without redeploying model code.</span>
+                <h2>Opaque Identifiers and Role-Limited API Keys</h2>
+                <span>Use opaque licensee numbers instead of names or email addresses. Give client code a licensee-role API key that can validate but cannot change your products or licenses, and rotate or revoke keys when you need to. Changing a customer's licenses changes their access without redeploying model code.</span>
                 <br><br>
                 <a href="/features/">All platform features →</a>
             </article>
@@ -152,7 +152,7 @@ sitemap:
     <div class="col-md-12 NL_form_light NL_block">
         <div class="col-md-8 col-md-offset-2 NL_form_light_text">
             <h2>Monetise AI Usage Without Rebuilding Billing</h2>
-            <span>Use NetLicensing to meter tokens, attribute agent usage, and enforce quotas while keeping AI orchestration focused on product behaviour.</span>
+            <span>Use NetLicensing to meter tokens, sell credit packs and check quotas while your AI orchestration stays focused on product behaviour.</span>
 
             <div class="NL_cta_center NL_cta_group">
                 <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=ai-agentic" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>

@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Manufacturing & Industry 4.0 Licensing — OT Software, Feature Activation & Offline Validation"
-description: "License industrial and OT software with node-locked entitlements, remote feature activation, offline validation, and air-gapped support for factory environments."
+title: "Industrial & OT Software Licensing"
+description: "License industrial and OT software with node-locked entitlements, remote feature activation, offline validation and air-gapped support for factories."
+last_modified_at: 2026-11-28
 permalink: "/industries/manufacturing-industry-4/"
 use_cbpscroller: true
 tags:
@@ -76,7 +77,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/industry-manufacturing-usage-telemetry.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Limited Signal From the Installed Base</h3>
-                <p>OEMs need to know which licensed features customers use, which modules sit dormant, and where upgrades make sense. Entitlement-linked usage records support better pricing and expansion conversations.</p>
+                <p>OEMs need to know which licensed features customers use, which modules sit dormant, and where upgrades make sense. License data per machine supports better pricing and expansion conversations.</p>
             </figcaption>
         </figure>
     </div>
@@ -104,7 +105,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Hardware-Locked Licensing for Industrial Machines</h2>
-                <span>Bind entitlements to CPU serial numbers, MAC addresses, secure elements, or custom hardware identifiers. Signed license files validate locally so machines can enforce license terms inside isolated OT environments.</span>
+                <span>Bind entitlements to CPU serial numbers, MAC addresses, secure elements, or custom hardware identifiers. Signed offline validation files can be checked locally, so machines can apply license terms inside isolated OT environments.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/node-locked">Learn about Node-Locked model →</a>
             </article>
@@ -130,7 +131,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Air-Gapped Deployment Support</h2>
-                <span>License files can be issued and validated on the device without internet dependency at runtime. This supports production environments, clean rooms, and isolated OT networks where outbound connectivity is restricted by policy, regulation, or physical constraint.</span>
+                <span>Offline validation files are issued per customer and checked on the device without an internet connection; renewals need a new file. The NetLicensing Agent can also answer validations inside the plant network. This supports production environments, clean rooms, and isolated OT networks where outbound connectivity is restricted by policy, regulation, or physical constraint.</span>
                 <br><br>
                 <a href="/features/">All platform features →</a>
             </article>

@@ -54,6 +54,18 @@
   description: "Product usage tracking and analytics show how your customers use your software."
   icon: "/img/features/product_usage_tracking_and_analytics.png"
 
+- name: "Powered by Labs64.IO"
+  description: "NetLicensing builds on modules from the <a href='https://labs64.io'>Labs64.IO Ecosystem</a>, with their source code public on GitHub for you to inspect."
+  icon: "/img/features/labs64_io_ecosystem.png"
+
+- name: "AuditFlow"
+  description: "A reliable trail of business events with <a href='https://labs64.io/products/auditflow/'>AuditFlow</a>: sensitive fields are masked before anything is stored, and delivery is retried if a destination is unavailable."
+  icon: "/img/features/auditflow.png"
+
+- name: "Reporting"
+  description: "Clear answers from your stored events with <a href='https://labs64.io/products/reporting/'>Reporting</a>: read-only reports on agreed metrics, where each account sees only its own data."
+  icon: "/img/features/reporting.png"
+
 - name: "Online Licenses Management Portal"
   description: "The NetLicensing Management Console is one place to manage all your products, product modules, license templates, customers and licenses."
   icon: "/img/features/online_management_portal.png"

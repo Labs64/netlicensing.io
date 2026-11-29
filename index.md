@@ -1,7 +1,8 @@
 ---
 layout: page
-title: Innovative License Management Solution
-description: "NetLicensing allows Software Vendors to deliver and activate product licenses online and provides the ability to adopt numerous ready-to-use Licensing Models"
+title: "Software License Management for Vendors"
+description: "Software license management as a service: licensing models, a REST API, online sales and an MCP server for AI agents. EU-operated, in service since 2010."
+last_modified_at: 2026-11-28
 permalink: /
 sitemap:
   priority: 0.8
@@ -12,7 +13,7 @@ no-cache: true
 <div class="row NL_main_banner NL_home_hero">
     <div class="col-md-6 col-md-offset-1 NL_about NL_home_pitch">
         <h1>All-in-one licensing automation for your digital products and services</h1>
-        <span>Add trials, subscriptions, floating, node-locked and usage-based licensing through one API, and sell licenses online. No license server of your own.</span>
+        <span>Software licensing through one API: trials, subscriptions, floating, node-locked and usage-based. Sell licenses online, with no license server of your own.</span>
         <div class="NL_home_actions">
             <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_home&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_home&amp;utm_content=hero-signup"
                class="NL_button button_main NL_light_btn NL_cta_primary" role="button"><i class="fa fa-user-plus"></i>Sign Up Free</a>
@@ -31,7 +32,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
   "expires": "2027-11-30T09:00:00.000Z"
 }
 {% endhighlight %}
-        <small>Simplified example. <a href="{{ '/getting-started/#validate' | relative_url }}">See the full request and response</a></small>
+        <small>Response simplified. <a href="{{ '/getting-started/#validate' | relative_url }}">Try the real call &rarr;</a></small>
     </figure>
 </div>
 
@@ -49,7 +50,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
             <figure class="hover_effect"><figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/different_hosting_options.png' | relative_url }}" alt="">
                 <h3>EU Operated</h3>
-                <p>Run by Labs64 GmbH in Germany, with managed hosting on AWS in Ireland.</p>
+                <p>In service since 2010, run by Labs64 GmbH in Germany, with managed hosting on AWS in Ireland.</p>
                 <p class="NL_home_link"><a href="{{ '/trust/' | relative_url }}">Trust and privacy &rarr;</a></p>
             </figcaption></figure>
         </div>
@@ -83,7 +84,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
 <section class="NL_home_section">
     <header class="NL_home_head">
         <h2>What NetLicensing Takes Off Your Plate</h2>
-        <p>Activation, licensing models, online sales and integration.</p>
+        <p>Activation, licensing models, online sales, integration and AI usage.</p>
     </header>
 
 <div class="row NL_feature_story" id="simplify-license-activation">
@@ -141,6 +142,18 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
     </div>
 </div>
 
+<div class="row NL_feature_story" id="license-ai-products">
+    <div class="col-md-5 col-md-offset-1">
+        <img loading="lazy" decoding="async" src="{{ '/img/netlicensing-industry-ai-usage-metering.png' | relative_url }}" alt="">
+    </div>
+    <div class="col-md-5">
+        <h3>License AI Products, Manage Them With AI Agents</h3>
+        <p>Sell tokens, API calls or agent runs as Pay-per-Use credits, or cap them with quotas. With the NetLicensing MCP server, AI assistants such as Claude and GitHub Copilot manage products, customers and licenses in plain language.</p>
+        <p><a href="{{ '/industries/ai-agentic-products/' | relative_url }}">Licensing for AI products &rarr;</a></p>
+        <p><a href="https://netlicensing.io/wiki/netlicensing-mcp">NetLicensing MCP server &rarr;</a></p>
+    </div>
+</div>
+
 </section>
 
 {%- assign industries = site.data.navigation | where: "title", "Industries" | first %}
@@ -183,14 +196,41 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
 </div>
 </section>
 
-<section class="NL_home_section NL_home_close">
+<section class="NL_home_section">
     <header class="NL_home_head">
-        <h2>Start Licensing Your Product</h2>
-        <p>The Community plan is free, and the 30-day Premium trial needs no credit card.</p>
+        <h2>Software Licensing Questions, Answered</h2>
+        <p>The short version, with a link to the details.</p>
     </header>
-    <div class="NL_cta_group">
-        <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_home&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_home&amp;utm_content=closing-signup" class="NL_button button_main NL_dark_btn"><i class="fa fa-user-plus"></i>Sign Up Free</a>
-        <a href="{{ '/pricing/' | relative_url }}" class="NL_button button_main NL_dark_btn"><i class="fa fa-tags"></i>Compare plans</a>
-        <a href="{{ '/contact/' | relative_url }}"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn"><i class="fa fa-calendar"></i>Book a call</a>
+    {%- for item in site.data.homefaq %}
+    {%- assign column = forloop.index0 | modulo: 2 %}
+    {%- if column == 0 %}
+    <div class="row NL_FAQ">
+        <div class="col-md-5 col-md-offset-1">
+    {%- else %}
+        <div class="col-md-4 col-md-offset-1">
+    {%- endif %}
+            <h3>{{ item.question }}</h3>
+            <p>{{ item.answer }}</p>
+            {%- if item.link %}
+            <p><a href="{% if item.link.url contains '://' %}{{ item.link.url }}{% else %}{{ item.link.url | relative_url }}{% endif %}">{{ item.link.label }} &rarr;</a></p>
+            {%- endif %}
+        </div>
+    {%- if column == 1 or forloop.last %}
     </div>
+    {%- endif %}
+    {%- endfor %}
 </section>
+
+<div class="row">
+    <div class="col-md-12 NL_form_light NL_block">
+        <div class="col-md-8 col-md-offset-2 NL_form_light_text">
+            <h2>Start Licensing Your Product</h2>
+            <span>The Community plan is free, and the 30-day Premium trial needs no credit card.</span>
+            <div class="NL_cta_center NL_cta_group">
+                <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io_home&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_home&amp;utm_content=closing-signup" class="NL_button button_main NL_dark_btn"><i class="fa fa-user-plus"></i>Sign Up Free</a>
+                <a href="{{ '/pricing/' | relative_url }}" class="NL_button button_main NL_dark_btn"><i class="fa fa-tags"></i>Compare plans</a>
+                <a href="{{ '/contact/' | relative_url }}"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_dark_btn"><i class="fa fa-calendar"></i>Book a call</a>
+            </div>
+        </div>
+    </div>
+</div>

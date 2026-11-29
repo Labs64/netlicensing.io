@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Data & Analytics Licensing — Query Metering, Quotas & Consumption-Based Billing"
-description: "License data and analytics products by query volume, rows processed, API calls, seats, or capacity. NetLicensing supports usage metering, quotas, and self-serve upgrades."
+title: "Data & Analytics Usage-Based Licensing"
+description: "License data and analytics products by query volume, rows processed, API calls, seats or capacity, with usage metering, quotas and self-serve upgrades."
+last_modified_at: 2026-11-28
 permalink: "/industries/data-analytics/"
 use_cbpscroller: true
 tags:
@@ -89,7 +90,7 @@ sitemap:
     <div class="col-md-12 NL_container">
         <div class="col-md-6 col-md-offset-3 NL_container_text">
             <h2>The Entitlement Layer for Usage-Based Analytics Products</h2>
-            <span>NetLicensing handles consumption tracking, quota enforcement, and self-serve upgrades so your data pipeline can stay focused on delivering results.</span>
+            <span>NetLicensing keeps credit balances, returns each customer's quotas and sells upgrades, so your data pipeline can focus on delivering results.</span>
         </div>
     </div>
 </div>
@@ -104,7 +105,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Meter Queries, Rows, API Calls, or Custom Units</h2>
-                <span>Track any unit your product delivers: queries executed, rows scanned, dashboards generated, reports exported, or API calls consumed. Define quotas and overage rules per customer plan, then validate usage through NetLicensing.</span>
+                <span>Track any unit your product delivers: queries executed, rows scanned, dashboards generated, reports exported, or API calls consumed. Sell it as Pay-per-Use credits or as a quota per plan; your service reports usage or reads the limit when it validates.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/pay-per-use">Learn about Pay-per-Use model →</a>
             </article>
@@ -113,7 +114,7 @@ sitemap:
         <section class="cbp-so-section">
             <article class="cbp-so-side cbp-so-side-left">
                 <h2>Multi-Dimensional Quota Enforcement</h2>
-                <span>Set independent limits on seats, active projects, data source connections, query volume, and concurrency. Move from blunt flat tiers to usage-based packages without rewriting entitlement logic inside each service.</span>
+                <span>Set independent limits on seats, active projects, data source connections, query volume, and concurrency. Give each limit its own product module, and let your services enforce the numbers the validation returns.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/quota">Learn about Quota model →</a>
             </article>
@@ -151,7 +152,7 @@ sitemap:
     <div class="col-md-12 NL_form_light NL_block">
         <div class="col-md-8 col-md-offset-2 NL_form_light_text">
             <h2>Turn Analytics Consumption Into Measurable Revenue</h2>
-            <span>Use NetLicensing to match pricing to data usage, enforce multi-dimensional quotas, and let customers self-serve capacity upgrades when demand grows.</span>
+            <span>Use NetLicensing to match pricing to data usage, manage several quotas per customer, and let customers buy more capacity when demand grows.</span>
 
             <div class="NL_cta_center NL_cta_group">
                 <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=data-analytics" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>

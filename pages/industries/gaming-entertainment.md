@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Gaming & Entertainment Licensing — Session Control, DLC Entitlements & Cross-Platform Access"
-description: "Manage game and entertainment licensing with concurrent session control, DLC entitlements, season passes, and cross-platform access validation through NetLicensing."
+title: "Game Licensing, DLC & Session Control"
+description: "License games and entertainment products: concurrent session control, DLC entitlements, season passes and validation across platforms with NetLicensing."
+last_modified_at: 2026-11-28
 permalink: "/industries/gaming-entertainment/"
 use_cbpscroller: true
 tags:

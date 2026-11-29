@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "IoT & Embedded Systems Licensing — Node-Locked Devices, OTA Activation & Offline Entitlements"
+title: "IoT & Embedded Device Licensing"
 description: "License IoT and embedded software with hardware-bound entitlements, OTA feature activation, offline validation, and fleet-scale device entitlement management."
+last_modified_at: 2026-11-28
 permalink: "/industries/iot-embedded-systems/"
 use_cbpscroller: true
 tags:
@@ -104,7 +105,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Hardware-Bound Node-Locked Licensing</h2>
-                <span>Bind entitlements to unique device identifiers such as serial numbers, MAC addresses, secure element IDs, or custom hardware fingerprints. Signed license files validate locally, helping prevent unauthorised firmware use in the field.</span>
+                <span>Bind entitlements to unique device identifiers such as serial numbers, MAC addresses, secure element IDs, or custom hardware fingerprints. Signed offline validation files can be checked on the device, helping prevent unauthorised firmware use in the field.</span>
                 <br><br>
                 <a href="https://netlicensing.io/wiki/node-locked">Learn about Node-Locked model →</a>
             </article>
@@ -130,7 +131,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Offline-First Validation for Edge Deployments</h2>
-                <span>Devices can validate entitlement state locally using signed license files, reducing dependency on internet connectivity at runtime. This supports industrial IoT, remote infrastructure, and field-deployed hardware where connection reliability cannot be assumed.</span>
+                <span>Devices can check entitlements locally with a signed offline validation file or a cached response, reducing dependency on internet connectivity at runtime. Renewals need a new file or a new validation. This supports industrial IoT, remote infrastructure, and field-deployed hardware where connection reliability cannot be assumed.</span>
                 <br><br>
                 <a href="/features/">All platform features →</a>
             </article>

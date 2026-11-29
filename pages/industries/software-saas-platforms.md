@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Software & SaaS Licensing — Subscriptions, Feature Gating & Entitlement Management"
+title: "SaaS Licensing & Entitlement Management"
 description: "Manage SaaS subscription tiers, feature gates, trials, and multi-tenant entitlements with NetLicensing's flexible licensing and monetisation platform."
+last_modified_at: 2026-11-28
 permalink: "/industries/software-saas-platforms/"
 use_cbpscroller: true
 tags:
@@ -58,7 +59,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/industry-saas-feature-gating.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Feature Gates Become Hard to Govern</h3>
-                <p>Enabling a feature for Enterprise, a reseller tenant, or a single pilot customer often creates scattered conditional logic across services. A central entitlement layer keeps access decisions visible and auditable.</p>
+                <p>Enabling a feature for Enterprise, a reseller tenant, or a single pilot customer often creates scattered conditional logic across services. A central entitlement layer keeps access decisions in one visible place.</p>
             </figcaption>
         </figure>
     </div>
@@ -89,7 +90,7 @@ sitemap:
     <div class="col-md-12 NL_container">
         <div class="col-md-6 col-md-offset-3 NL_container_text">
             <h2>Externalise SaaS Entitlements. Keep Shipping Product.</h2>
-            <span>NetLicensing takes licensing decisions out of the application layer. Plans, feature gates, trial rules, and tenant boundaries are defined centrally and checked through the validation API.</span>
+            <span>NetLicensing takes licensing decisions out of the application layer. Plans, feature gates, and trial rules are defined centrally, each tenant is a separate licensee, and your back end checks them through the validation API.</span>
         </div>
     </div>
 </div>

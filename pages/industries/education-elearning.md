@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Education & E-Learning Licensing — Site Licenses, Cohort Access & Learner Seats"
-description: "Manage education software licensing with institutional site licenses, cohort access windows, learner seat management, and usage records for EdTech renewals."
+title: "EdTech & E-Learning Software Licensing"
+description: "License education software with NetLicensing: campus floating seats, access windows for terms and cohorts, learner seat management and data export for renewals."
+last_modified_at: 2026-11-28
 permalink: "/industries/education-elearning/"
 use_cbpscroller: true
 tags:
@@ -126,11 +127,11 @@ sitemap:
         <section class="cbp-so-section">
             <figure class="cbp-so-side cbp-so-side-left">
                 <img loading="lazy" decoding="async" src="{{ '/img/netlicensing-industry-education-usage-renewals.png' | prepend: site.baseurl | prepend: site.url }}"
-                     alt="Seat Management & Usage Tracking" title="Seat Management & Usage Tracking">
+                     alt="Seat Management for Renewals" title="Seat Management for Renewals">
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
-                <h2>Learner Usage Data That Wins Renewals</h2>
-                <span>Provision and deprovision learner seats programmatically through the REST API. Track access per learner, course, and department so institutional renewal discussions can be supported by adoption data instead of guesswork.</span>
+                <h2>Seat Data for Renewal Conversations</h2>
+                <span>Provision and deprovision learner seats programmatically through the REST API. Store course or department as custom properties, and export customers and licenses through the API to show at renewal which seats and modules each department holds.</span>
                 <br><br>
                 <a href="/features/">All platform features →</a>
             </article>
@@ -151,7 +152,7 @@ sitemap:
     <div class="col-md-12 NL_form_light NL_block">
         <div class="col-md-8 col-md-offset-2 NL_form_light_text">
             <h2>Match Education Licenses to the Academic Calendar</h2>
-            <span>Use NetLicensing for campus site licenses, cohort-bounded provisioning, learner seat management, and usage records that support institutional renewals.</span>
+            <span>Use NetLicensing for campus site licenses, cohort-bounded provisioning, learner seat management, and license data that supports institutional renewals.</span>
 
             <div class="NL_cta_center NL_cta_group">
                 <a href="https://ui.netlicensing.io/#/register?utm_source=netlicensing.io&utm_medium=industries&utm_campaign=education" class="NL_button button_main NL_dark_btn"><i class="fa fa-rocket"></i>Start Building Free</a>

@@ -1,0 +1,21 @@
+# Questions on the home page. The visible FAQ (index.md) and its FAQPage JSON-LD
+# (_includes/jsonld.html) are both built from this file, so they always match.
+# Keep answers plain text; `link` is optional and shown under the answer.
+- question: "What is NetLicensing?"
+  answer: "Labs64 NetLicensing is a software license management service (Licensing-as-a-Service). You set up your products and licensing models, your application asks the REST API what a customer may use, and customers buy and renew in NetLicensing Shop."
+  link: { label: "Overview", url: "https://netlicensing.io/wiki/overview" }
+- question: "Who is it for?"
+  answer: "Companies that sell software, SaaS, APIs or connected devices and need to license them to their customers. It is not a tool for tracking the software licenses your own company has bought."
+  link: { label: "Industries and examples", url: "/case-studies/" }
+- question: "Is there a free plan?"
+  answer: "Yes. The Community plan is free, and the 30-day Premium trial needs no credit card."
+  link: { label: "Plans and pricing", url: "/pricing/" }
+- question: "Where is it hosted?"
+  answer: "Labs64 GmbH in Germany runs NetLicensing, with managed hosting on AWS in Ireland. Every vendor who asks gets a GDPR Data Processing Agreement."
+  link: { label: "Trust and privacy", url: "/trust/" }
+- question: "Does licensing work offline?"
+  answer: "Yes. Your application can cache a validation result until it expires or check a signed offline validation file. The NetLicensing Agent, on Select and Enterprise, validates inside a network without internet access."
+  link: { label: "Offline validation", url: "https://netlicensing.io/wiki/offline-license-validation" }
+- question: "Can we host NetLicensing ourselves?"
+  answer: "Yes, with Enterprise: self-hosted with Docker Compose or Kubernetes, or a dedicated environment that Labs64 operates."
+  link: { label: "Enterprise", url: "/enterprise/" }
