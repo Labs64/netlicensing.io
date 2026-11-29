@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Case Studies"
-description: "Example solutions that show how different products can use NetLicensing, with business models and licensing setups"
+title: "Software Licensing Examples"
+description: "Example solutions showing how software, SaaS, gaming, IoT and other products can use NetLicensing, with business models and licensing setups."
+last_modified_at: 2026-11-28
 permalink: "/case-studies/"
 tags:
 - Case Studies

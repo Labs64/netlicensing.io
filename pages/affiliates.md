@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Labs64 NetLicensing Affiliate Program"
-description: "Earn up to 20% recurring commissions on paying referrals with the NetLicensing Affiliate Program"
+title: "Software Licensing Affiliate Program"
+description: "Earn up to 20% recurring commission with the NetLicensing Affiliate Program by referring software vendors to a licensing platform in service since 2010."
+last_modified_at: 2026-11-28
 permalink: "/affiliates/"
 tags:
 - affiliate
@@ -22,7 +23,7 @@ sitemap:
 <div class="row NL_banner">
     <div class="col-md-8 col-md-offset-2 NL_about">
         <h1>Labs64 NetLicensing Affiliate Program</h1>
-        <span>Join NetLicensing Affiliate Program and earn up to <strong>20% lifetime recurring commissions</strong> on paying referrals.</span>
+        <span>Join the NetLicensing Affiliate Program and earn up to <strong>20% recurring commission</strong> for as long as the customers you refer keep paying.</span>
         <div class="row">
             <div class="col-md-12">
                 <a href="/contact/"
@@ -44,14 +45,14 @@ sitemap:
                 <span>Fill out your information and create an affiliate account. Once you log in you’ll have access to your dashboard where you can get your custom affiliate link, and track your referrals and commissions.</span>
                 <h3>Why NetLicensing Affiliate Program?</h3>
                 <ul>
-                  <li>Rockstar license management platform</li>
-                  <li>B2B level deals</li>
-                  <li>20% monthly recurring commission for a lifetime</li>
-                  <li>Longest CLV - 4 years in average</li>
-                  <li>Extended Cookie Life - 90 days</li>
-                  <li>Suits requirements of both SMB & Enterprise</li>
-                  <li>Marketing Materials</li>
-                  <li><strong>Special Bonus:</strong> You get 12 months of the Basic Plan (worth €576) for free for every 30 customers that you refer to our platform.</li>
+                  <li>License management platform in service since 2010</li>
+                  <li>B2B-level deals</li>
+                  <li>Up to 20% recurring commission, for the lifetime of the paying customer</li>
+                  <li>Long customer lifetime: 4 years on average</li>
+                  <li>90-day cookie lifetime</li>
+                  <li>Fits both small businesses and enterprises</li>
+                  <li>Marketing materials</li>
+                  <li><strong>Special bonus:</strong> 12 months of the Basic plan free for every 30 customers you refer to our platform.</li>
                 </ul>
             </article>
         </section>
@@ -60,13 +61,13 @@ sitemap:
             <article class="cbp-so-side cbp-so-side-left">
                 <h2>Share Link</h2>
 
-                <span>Share NetLicensing with your audience using your custom affiliate link in order to start earning. NetLicensing helps thousands of software vendors enabling license management for their products.</span>
-                <h3>Everyone can make money online as NetLicensing affiliates</h3>
+                <span>Share NetLicensing with your audience using your custom affiliate link in order to start earning. NetLicensing helps thousands of software vendors manage licenses for their products.</span>
+                <h3>Who can be a NetLicensing affiliate?</h3>
                 <ul>
-                  <li>Website Owners</li>
+                  <li>Website owners</li>
                   <li>Marketers</li>
-                  <li>Bloggers and Content Writers</li>
-                  <li>LinkedIners, YouTubers and Social Media Superstars</li>
+                  <li>Bloggers and content writers</li>
+                  <li>LinkedIn, YouTube and social media creators</li>
                 </ul>
             </article>
             <figure class="cbp-so-side cbp-so-side-right">
@@ -81,7 +82,7 @@ sitemap:
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Get Rewarded</h2>
 
-                <span>We give you up to 20% commission for every paying customer who signs up through your affiliate link.
+                <span>You earn up to 20% recurring commission on every paying customer who signs up through your affiliate link, for as long as they keep paying.
                 </span>
             </article>
         </section>
@@ -106,32 +107,32 @@ sitemap:
 </div>
 
 <div id="faq" class="row NL_block">
-    <h2 class="col-md-12">Read through popular questions and answers about the affiliate program.</h2>
+    <h2 class="col-md-12">Affiliate Program Questions, Answered</h2>
 </div>
 
 <div class="row NL_FAQ">
     <div class="col-md-5 col-md-offset-1">
-        <h3>How much does NetLicensing's affiliate program pay in commissions?</h3>
+        <h3>How much commission does the affiliate program pay?</h3>
 
-        <p>As a NetLicensing affiliate, you'll earn up to 20% recurring commissions on all paying customers you refer to us.</p>
+        <p>You earn up to 20% recurring commission on every paying customer you refer, for as long as that customer keeps paying.</p>
     </div>
     <div class="col-md-4 col-md-offset-1">
         <h3>Where do I find my shareable affiliate link?</h3>
 
-        <p>As soon as you sign-in as a NetLicensing affiliate, we’ll provide you with your unique affiliate link. You can use it anywhere you’d like.</p>
+        <p>Once you sign in as a NetLicensing affiliate, you get your unique affiliate link. You can use it anywhere you like.</p>
     </div>
 </div>
 
 <div class="row NL_FAQ">
     <div class="col-md-5 col-md-offset-1">
-        <h3>Can I refer myself on purchase?</h3>
+        <h3>Can I refer myself?</h3>
 
-        <p>Self-referrals strictly prohibited from the NetLicensing affiliate program. We want you to be able to provide a great system to earn commission by recommending others to the NetLicensing system and not get yourself a 20% discount.</p>
+        <p>No. Self-referrals are strictly prohibited. The commission rewards you for recommending NetLicensing to others; it is not a discount on your own purchase.</p>
     </div>
     <div class="col-md-4 col-md-offset-1">
         <h3>How do you track conversions?</h3>
 
-        <p>Conversions are tracked through your affiliate link provided by our affiliate tracking software.</p>
+        <p>Our affiliate tracking software records conversions through your affiliate link.</p>
     </div>
 </div>
 
@@ -139,12 +140,12 @@ sitemap:
     <div class="col-md-5 col-md-offset-1">
         <h3>How much can I earn from your Affiliate Program?</h3>
 
-        <p>There is no capping on how much you can earn from NetLicensing Affiliate Program. As long as we are getting paid customers from your link, you’ll keep earning from us.</p>
+        <p>There is no cap. You keep earning for as long as the customers who came through your link keep paying.</p>
     </div>
     <div class="col-md-4 col-md-offset-1">
-        <h3>I am interested in your Affiliate Program but have more questions whom should I reach out?</h3>
+        <h3>Who can I ask if I have more questions?</h3>
 
-        <p>You can either send us a message using our chat support or write us at info@netlicensing.io. We’ll get back to you in no time.</p>
+        <p>Send us a message in the chat or write to info@netlicensing.io, and we will get back to you.</p>
     </div>
 </div>
 
@@ -152,12 +153,12 @@ sitemap:
     <div class="col-md-5 col-md-offset-1">
         <h3>How long do cookies last for?</h3>
 
-        <p>We use Cookies to track your referrals. The cookies last for 90 days after someone clicks on your link. If they click again, the 90 days starts again.</p>
+        <p>We use cookies to track your referrals. A cookie lasts 90 days after someone clicks your link, and a new click starts the 90 days again.</p>
     </div>
     <div class="col-md-4 col-md-offset-1">
         <h3>When and how do I get paid?</h3>
 
-        <p>We send payment via PayPal each month after verification and your balance exceeds 100 EUR. Before the first transfer, we’ll give you a heads up by email and ask for your PayPal email.</p>
+        <p>We pay monthly via PayPal, after verification and once your balance exceeds 100 EUR. Before the first transfer, we email you and ask for your PayPal address.</p>
     </div>
 </div>
 
@@ -165,10 +166,10 @@ sitemap:
     <div class="col-md-12 NL_container">
         <div class="col-md-6 col-md-offset-3 NL_container_text">
             <h2>Download our Affiliates Media Kit</h2>
-            <span>In this kit, we have NetLicensing visuals and logos to use on your site, social media or even run an ad to get your visitors signing up.</span>
+            <span>The kit contains NetLicensing visuals and logos for your site, social media or ads.</span>
 
             <form action="https://drive.google.com/drive/folders/1P1KIc1cuAtB5d3bBzZ8wI8RZQMuO4Wbh?usp=sharing" method="GET"
-                  name="Download kit" id="download-affiliate-kit"
+                  name="Download kit" id="download-affiliate-kit" target="_blank" rel="noopener nofollow"
                   novalidate>
                 <button type="submit" class="NL_button button_main NL_dark_btn NL_wide_btn">
                     <i class="fa fa-cloud-download"></i>Download kit

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "For Integrators"
-description: "Integrate NetLicensing: REST API and OpenAPI specification, client libraries for Java, .NET, PHP, JavaScript, Kotlin and C++, an MCP server for AI agents, webhooks, offline validation and ready-made integrations."
+title: "Software Licensing API for Integrators"
+description: "Integrate software licensing: REST API and OpenAPI spec, client libraries for six languages, an MCP server, webhooks, offline validation and integrations."
 last_modified_at: 2026-11-28
 permalink: "/documentation/"
 tags:

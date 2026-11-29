@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Contact NetLicensing"
-description: "Contact the NetLicensing team at Labs64 about licensing your product, plans and pricing, Enterprise or your integration. Send a message, email info@netlicensing.io or book a call."
+description: "Contact the NetLicensing team at Labs64 about software licensing, plans, Enterprise or your integration. Send a message, email us or book a call."
 last_modified_at: 2026-11-28
 permalink: "/contact/"
 tags:

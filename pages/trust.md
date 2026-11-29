@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Trust"
+title: "Trust, Privacy and Security"
 description: "How NetLicensing handles your data: hosting, GDPR agreement, subprocessors, security measures, SLA, security advisories and how to report an issue."
+last_modified_at: 2026-11-28
 permalink: "/trust/"
 tags:
 - Trust

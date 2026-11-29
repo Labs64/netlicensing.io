@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Getting Started"
-description: "Configure a product, validate a customer and sell licenses: NetLicensing in three steps, with copy-ready API examples."
+title: "Getting Started with the Licensing API"
+description: "Add licensing to your software in three steps: configure a product, validate a customer and sell licenses, with copy-ready API examples."
+last_modified_at: 2026-11-28
 permalink: "/getting-started/"
 tags:
 - getting started

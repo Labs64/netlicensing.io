@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Licensing Models"
-description: "Compare NetLicensing licensing models: Try & Buy, Subscription, Multi-Feature, Floating, Node-Locked, Pay-per-Use, Quota, Pricing Table, Rental and Discount, and the lowest plan that includes each."
+title: "Software Licensing Models"
+description: "Compare software licensing models: trial, subscription, feature-based, floating, node-locked, usage-based, quota and more, with the lowest plan for each."
 last_modified_at: 2026-11-28
 permalink: /licensing-models/
 tags:
@@ -36,7 +36,7 @@ sitemap:
 <div class="row NL_banner">
     <div class="col-md-6 col-md-offset-3 NL_about_page">
         <h1>Licensing models tailored to your needs</h1>
-        <span>NetLicensing covers licensing models from single-user to network overflow licenses, and lets software vendors map and combine them.</span>
+        <span>NetLicensing covers software licensing models from single-user to network overflow licenses, and lets software vendors map and combine them.</span>
     </div>
 </div>
 

@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "NetLicensing for Enterprise"
-description: "Enterprise software licensing on your terms: self-hosted or dedicated, a contractual SLA, SSO, audit log, EU hosting and a technical manager for your rollout."
+title: "Enterprise Software License Management"
+description: "Enterprise software licensing: self-hosted or dedicated, a contractual SLA, SSO, audit log, EU hosting and a technical manager for your rollout."
+last_modified_at: 2026-11-28
 permalink: "/enterprise/"
 use_cbpscroller: true
 tags:
@@ -122,7 +123,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>EU Operations, Backed by Contract</h2>
-                <span>NetLicensing is operated by Labs64 GmbH in Germany and hosted on AWS in Ireland. The Service Level Agreement commits to 99.5% monthly uptime, with service credits if we fall short. Data transfer is encrypted, your data is deleted on request, and source code escrow is available on request.</span>
+                <span>NetLicensing has been in service since 2010. Labs64 GmbH operates it from Germany, with hosting on AWS in Ireland. The Service Level Agreement commits to 99.5% monthly uptime, with service credits if we fall short. Data transfer is encrypted, your data is deleted on request, and source code escrow is available on request.</span>
                 <br><br>
                 <a href="https://www.labs64.com/legal/terms-of-service/netlicensing/service-level-agreement-1-1/" target="_blank" rel="noopener">Read the Service Level Agreement &rarr;</a>
                 <br>
