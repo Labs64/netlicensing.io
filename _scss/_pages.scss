@@ -387,11 +387,7 @@ section#articles {
   }
 }
 
-// Articles: a readable line length, and no justified gaps on phones.
-.NL_post .post-content {
-  max-width: 76ch;
-}
-
+// Articles: no justified gaps on phones.
 @media (max-width: 767px) {
   .post-content p,
   .NL_case_study {
