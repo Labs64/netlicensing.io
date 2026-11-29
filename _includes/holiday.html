@@ -1,0 +1,32 @@
+{%- comment -%}
+  Christmas decorations for the home page hero: snow, a string of lights and a snow edge.
+  Dates: _data/holiday.yml. Styles: _scss/_holiday.scss.
+{%- endcomment -%}
+<!-- Not deferred: decides before the hero is painted. -->
+<script src="{{ '/js/holiday.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}"
+        data-start="{{ site.data.holiday.start }}" data-end="{{ site.data.holiday.end }}"></script>
+<div class="NL_holiday NL_holiday_decor" aria-hidden="true">
+    <!-- Three layers of falling snow, far to near. -->
+    <div class="NL_holiday_snow NL_holiday_snow_far"></div>
+    <div class="NL_holiday_snow NL_holiday_snow_mid"></div>
+    <div class="NL_holiday_snow NL_holiday_snow_near"></div>
+    <div class="NL_holiday_lights">
+        {%- for swag in (1..6) %}
+        <svg viewBox="0 0 240 70" focusable="false">
+            <path d="M0 4 Q120 60 240 4"/>
+            <g transform="translate(48 21.9) rotate(14)"><circle class="NL_holiday_halo NL_holiday_twinkle" cy="13" r="20"/><rect class="NL_holiday_socket" x="-3" y="-1" width="6" height="6"/><rect class="NL_holiday_cream" x="-6" y="5" width="12" height="16" rx="6"/></g>
+            <g transform="translate(120 32) rotate(0)"><circle class="NL_holiday_halo" cy="13" r="20"/><rect class="NL_holiday_socket" x="-3" y="-1" width="6" height="6"/><rect class="NL_holiday_apricot" x="-6" y="5" width="12" height="16" rx="6"/></g>
+            <g transform="translate(192 21.9) rotate(-14)"><rect class="NL_holiday_socket" x="-3" y="-1" width="6" height="6"/><rect class="NL_holiday_umber" x="-6" y="5" width="12" height="16" rx="6"/></g>
+        </svg>
+        {%- endfor %}
+    </div>
+    <svg class="NL_holiday_drift" viewBox="0 0 1000 40" preserveAspectRatio="none" focusable="false">
+        <defs>
+            <radialGradient id="NL_holiday_glow">
+                <stop class="NL_holiday_glow_in" offset="0"/>
+                <stop class="NL_holiday_glow_out" offset="1"/>
+            </radialGradient>
+        </defs>
+        <path d="M0 40V20C120 0 220 34 360 24S580 4 720 26S920 6 1000 18V40Z"/>
+    </svg>
+</div>

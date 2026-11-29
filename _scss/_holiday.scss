@@ -1,0 +1,178 @@
+// Christmas look of the home page (_includes/holiday.html). Hidden unless
+// js/holiday.js adds .NL_holiday_on within the dates of _data/holiday.yml.
+
+.NL_holiday {
+  display: none;
+}
+
+.NL_holiday_on {
+  .NL_holiday {
+    display: block;
+  }
+
+  .NL_home_hero {
+    position: relative;
+
+    > :not(.NL_holiday_decor) {
+      position: relative;
+      z-index: 1;
+    }
+  }
+}
+
+.NL_home_hero > .NL_holiday_decor {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+// Falling snow: each layer repeats one tile of flakes and moves by exactly one
+// tile (sideways by $drift tiles), so the loop has no visible jump. Nearer
+// flakes are larger, brighter and faster. Snow stays behind the hero content.
+@mixin NL_holiday_flakes($name, $tile, $drift, $seconds, $radius, $alpha, $spots) {
+  $images: ();
+
+  @each $spot in $spots {
+    $dot: radial-gradient(circle at nth($spot, 1) nth($spot, 2),
+      rgba($bg-white, $alpha) #{$radius}, rgba($bg-white, 0) #{$radius + 1px});
+    $images: append($images, $dot, comma);
+  }
+
+  .NL_holiday_snow_#{$name} {
+    top: -$tile;
+    right: -$tile;
+    left: -$tile;
+    background-image: $images;
+    background-size: $tile $tile;
+
+    @media (prefers-reduced-motion: no-preference) {
+      animation: NL_holiday_fall_#{$name} #{$seconds} linear infinite;
+    }
+  }
+
+  @keyframes NL_holiday_fall_#{$name} {
+    to {
+      transform: translate3d($drift * $tile, $tile, 0);
+    }
+  }
+}
+
+.NL_holiday_snow {
+  position: absolute;
+  bottom: 0;
+}
+
+@include NL_holiday_flakes(far, 230px, 0, 13s, 1px, .55,
+  (12px 30px) (74px 168px) (121px 82px) (166px 205px) (208px 118px));
+@include NL_holiday_flakes(mid, 340px, 1, 12s, 1.8px, .65,
+  (38px 52px) (112px 244px) (205px 136px) (262px 305px) (310px 20px));
+@include NL_holiday_flakes(near, 470px, -1, 11s, 2.8px, .75,
+  (64px 120px) (196px 388px) (301px 46px) (418px 262px));
+
+.NL_holiday_glow_in {
+  stop-color: $brand-cream;
+  stop-opacity: .95;
+}
+
+.NL_holiday_glow_out {
+  stop-color: $brand-cream;
+  stop-opacity: 0;
+}
+
+// The string of lights hangs from the lower edge of the fixed navigation.
+.NL_holiday_lights {
+  position: absolute;
+  top: 46px;
+  right: 0;
+  left: 0;
+  display: flex;
+
+  svg {
+    flex: 1 1 0;
+    min-width: 0;
+    height: auto;
+    overflow: visible;
+  }
+
+  path {
+    fill: none;
+    stroke: $brand-primary;
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+.NL_holiday_halo {
+  fill: url(#NL_holiday_glow);
+}
+
+.NL_holiday_socket,
+.NL_holiday_umber {
+  fill: $brand-primary;
+}
+
+.NL_holiday_cream {
+  fill: $brand-cream;
+}
+
+.NL_holiday_apricot {
+  fill: $brand-light;
+}
+
+.NL_holiday_drift {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  fill: $bg-white;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .NL_holiday_twinkle {
+    animation: NL_holiday_twinkle 4.8s ease-in-out infinite;
+  }
+
+  .NL_holiday_lights svg:nth-child(3n + 2) .NL_holiday_twinkle {
+    animation-delay: -1.6s;
+  }
+
+  .NL_holiday_lights svg:nth-child(3n) .NL_holiday_twinkle {
+    animation-delay: -3.2s;
+  }
+}
+
+@keyframes NL_holiday_twinkle {
+  50% {
+    opacity: .25;
+  }
+}
+
+// Fewer swags on narrower screens, so the bulbs keep their size.
+@media (max-width: 1199px) {
+  .NL_holiday_lights svg:nth-child(n + 6) {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .NL_holiday_lights svg:nth-child(n + 5) {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .NL_holiday_lights svg:nth-child(n + 3) {
+    display: none;
+  }
+
+  .NL_holiday_on .NL_home_hero {
+    padding-top: 120px;
+    padding-bottom: 50px;
+  }
+
+  .NL_holiday_drift {
+    height: 28px;
+  }
+}

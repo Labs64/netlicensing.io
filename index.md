@@ -11,6 +11,7 @@ no-cache: true
 <!-- Styles: _scss/_home.scss, _scss/_features.scss (illustrated rows). Every section below the
      banner has the same shape: centred title, one-line intro, content. -->
 <div class="row NL_main_banner NL_home_hero">
+    {% include holiday.html %}
     <div class="col-md-6 col-md-offset-1 NL_about NL_home_pitch">
         <h1>All-in-one licensing automation for your digital products and services</h1>
         <span>Software licensing through one API: trials, subscriptions, floating, node-locked and usage-based. Sell licenses online, with no license server of your own.</span>
