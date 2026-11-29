@@ -387,6 +387,20 @@ section#articles {
   }
 }
 
+// Articles: the gap before Related Posts matches the page margin, which also holds on the right.
+@media (min-width: 992px) {
+  .NL_other_posts {
+    padding-right: 0;
+    padding-left: 30px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .NL_other_posts {
+    padding-left: 50px;
+  }
+}
+
 // Articles: no justified gaps on phones.
 @media (max-width: 767px) {
   .post-content p,
