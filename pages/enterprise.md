@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Enterprise Software License Management"
-description: "Enterprise software licensing: self-hosted or dedicated, a contractual SLA, SSO, audit log, EU hosting and a technical manager for your rollout."
-last_modified_at: 2026-11-28
+description: "Enterprise software licensing: self-hosted or dedicated in your chosen AWS location, a contractual SLA, SSO, audit log and a technical manager."
+last_modified_at: 2026-11-30
 permalink: "/enterprise/"
 use_cbpscroller: true
 tags:
@@ -26,7 +26,7 @@ sitemap:
 <div class="row NL_banner">
     <div class="col-md-8 col-md-offset-2 NL_about_page">
         <h1>Software Licensing Built for Enterprise Requirements</h1>
-        <span>Run NetLicensing on your own infrastructure or in a dedicated environment we operate. A contractual SLA backs it, and a technical manager guides your rollout.</span>
+        <span>Run NetLicensing on your own infrastructure or in a dedicated environment we operate in the AWS location you choose. A contractual SLA backs it, and a technical manager guides your rollout.</span>
         <div class="NL_banner_actions">
             <a href="/contact/?utm_source=netlicensing.io_enterprise&amp;utm_medium=website&amp;utm_campaign=netlicensing.io_enterprise&amp;utm_content=enterprise-hero"{% if site.calendly_enabled %} onclick="Calendly.initPopupWidget({url: 'https://calendly.com/netlicensing/netlicensing-demo?primary_color=7B2A10'});return false;"{% endif %} class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-calendar"></i>Book a call</a>
             <a href="https://l64.cc/questionnaire" target="_blank" rel="noopener" class="NL_button button_main NL_light_btn" role="button"><i class="fa fa-sliders"></i>Describe your setup</a>
@@ -47,7 +47,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/different_hosting_options.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Your Infrastructure or Ours</h3>
-                <p>Self-host with Docker Compose or Kubernetes, or let us operate a dedicated environment for you.</p>
+                <p>Self-host with Docker Compose or Kubernetes, or let us operate a dedicated environment for you, in the AWS location you choose.</p>
             </figcaption>
         </figure>
     </div>
@@ -65,7 +65,7 @@ sitemap:
             <figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/security_encryption.png' | prepend: site.baseurl | prepend: site.url }}" alt=""/>
                 <h3>Security and Control</h3>
-                <p>Single sign-on through standards such as OpenID Connect, and an audit log of admin changes. Managed hosting stays in the EU, on AWS in Ireland.</p>
+                <p>Single sign-on through standards such as OpenID Connect, and an audit log of admin changes.</p>
             </figcaption>
         </figure>
     </div>
@@ -99,7 +99,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>Run It Where Your Security Team Wants It</h2>
-                <span>Pick a dedicated managed environment that we operate, or self-host with Docker Compose or Kubernetes. Sites without internet access validate licenses offline with the NetLicensing Agent, and virtual environments are supported. On request, we set up a separate test environment, so you can try integrations and releases before they reach production licensing.</span>
+                <span>Pick a dedicated managed environment that we operate in the AWS location you choose, in the EU or elsewhere, or self-host with Docker Compose or Kubernetes. Sites without internet access validate licenses offline with the NetLicensing Agent, and virtual environments are supported. On request, we set up a separate test environment, so you can try integrations and releases before they reach production licensing.</span>
                 <br><br>
                 <a href="/features/">All platform features &rarr;</a>
             </article>
@@ -123,7 +123,7 @@ sitemap:
             </figure>
             <article class="cbp-so-side cbp-so-side-right">
                 <h2>EU Operations, Backed by Contract</h2>
-                <span>NetLicensing has been in service since 2010. Labs64 GmbH operates it from Germany, with hosting on AWS in Ireland. The Service Level Agreement commits to 99.5% monthly uptime, with service credits if we fall short. Data transfer is encrypted, your data is deleted on request, and source code escrow is available on request.</span>
+                <span>NetLicensing has been in service since 2010. Labs64 GmbH operates it from Germany. The shared cloud runs on AWS in EU / Ireland; for a dedicated managed environment, you choose the AWS location. The Service Level Agreement commits to 99.5% monthly uptime, with service credits if we fall short. Data transfer is encrypted, your data is deleted on request, and source code escrow is available on request.</span>
                 <br><br>
                 <a href="https://www.labs64.com/legal/terms-of-service/netlicensing/service-level-agreement-1-1/" target="_blank" rel="noopener">Read the Service Level Agreement &rarr;</a>
                 <br>

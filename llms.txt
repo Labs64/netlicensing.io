@@ -53,7 +53,7 @@ New accounts receive a **30-day free Premium trial** (all features, no credit ca
 | Community | Free           | 1               | 50         | 10,000       | Attribution required; Try&Buy, Subscription, Discount models; PayPal only |
 | Basic     | €120/month (annual) | 3           | 200        | 100,000      | All online PSP; Try&Buy, Subscription, Discount, Multi-Feature, Pricing Table, Quota models; EU VAT |
 | Premium   | €380/month (annual) | 10         | 1000       | 1,000,000    | Try&Buy, Subscription, Discount, Multi-Feature, Floating, Node-Locked, Pricing Table, Quota, Pay-per-Use models; Shop customization; Customer Portal; Premium support |
-| Select    | Contact sales  | Customizable    | Customizable | Customizable | Extension of the Basic or Premium plan, not the same as Enterprise. All models; SLA 99.5%; NetLicensing Agent; Dedicated managed environment; Revenue Sharing; individually tailored pricing and feature set — contact sales for a custom quote |
+| Select    | Contact sales  | Customizable    | Customizable | Customizable | Extension of the Basic or Premium plan, not the same as Enterprise. All models; SLA 99.5%; NetLicensing Agent; Dedicated managed environment in the AWS location of your choice; Revenue Sharing; individually tailored pricing and feature set — contact sales for a custom quote |
 
 Customer packs (optional, on top of the plan price): Basic +100 customers for €40/month, at most 3 packs (up to 500 customers); Premium +500 customers for €120/month. Community has no packs; Select limits are customizable.
 
@@ -70,13 +70,13 @@ For enterprise and on-premise deployments, NetLicensing supports installation wi
 
 - **Docker Compose**: A ready-to-use `docker-compose.yml` configuration enables single-host self-hosted deployment with all required services pre-wired.
 - **Kubernetes (K8s)**: NetLicensing can be deployed on Kubernetes clusters for high-availability, auto-scaling, and cloud-native enterprise environments.
-- **Dedicated Managed Environment**: Available in the Select plan — Labs64 operates a dedicated NetLicensing instance on behalf of the customer, isolating data and resources from the shared cloud.
+- **Dedicated Managed Environment**: Available with Select and Enterprise — Labs64 operates a dedicated NetLicensing instance on behalf of the customer, isolating data and resources from the shared cloud. The customer chooses the AWS location.
 - **NetLicensing Agent**: For air-gapped or network-restricted environments, the Agent component runs on the customer's premises and provides offline license validation without internet connectivity.
-- **Hosting**: Managed hosting (shared cloud and dedicated environment): AWS, Ireland (EU).
+- **Hosting**: Shared cloud: AWS, Ireland (EU). Dedicated managed environment (Select and Enterprise): the AWS location the customer chooses.
 - **Source code escrow**: On request, the source code can be deposited with a third-party escrow agent.
 - **SLA service credits**: 99.50% monthly uptime; a credit of 10% of that month's charges below 99.50% and 30% below 99.00%, claimed by email within two billing cycles. Credits are the sole remedy.
 
-Enterprise is a separate offering from the Select plan, shaped per deal: self-hosting or a dedicated managed environment; 99.5% SLA; SSO via standard protocols such as OpenID Connect (enabled and tested per customer); audit log; separate test environment on request; source code escrow on request; dedicated technical manager, custom development, priority feature requests and migration from other licensing systems (priced per deal).
+Enterprise is a separate offering from the Select plan, shaped per deal: self-hosting or a dedicated managed environment in the AWS location the customer chooses; 99.5% SLA; SSO via standard protocols such as OpenID Connect (enabled and tested per customer); audit log; separate test environment on request; source code escrow on request; dedicated technical manager, custom development, priority feature requests and migration from other licensing systems (priced per deal).
 
 Enterprise setup is supported by the Labs64 team. Contact sales at https://netlicensing.io/contact/ or book a call to discuss infrastructure requirements.
 
@@ -217,7 +217,7 @@ EBAC/FeBAC article: https://netlicensing.io/blog/2026/01/21/introducing-entitlem
 - [For Integrators / Documentation](https://netlicensing.io/documentation/): Starting points (Getting Started, API Test Center with the demo account, REST API and OpenAPI reference), client libraries, MCP server, webhook notifications, offline validation, signed responses, NetLicensing Shop, integration guides and usage scenarios.
 - [Trust](https://netlicensing.io/trust/): Hosting, DPA, subprocessors, security measures, SLA, where to find security advisories (GitHub Security tab per repository; service advisories on request) and how to report an issue.
 - [Pricing](https://netlicensing.io/pricing/): Plan comparison (Community, Basic, Premium, Select), FAQ.
-- [Enterprise](https://netlicensing.io/enterprise/): NetLicensing Enterprise — contractual SLA, self-hosting, SSO via OpenID Connect, audit log, source code escrow, EU hosting on AWS in Ireland.
+- [Enterprise](https://netlicensing.io/enterprise/): NetLicensing Enterprise — contractual SLA, self-hosting, SSO via OpenID Connect, audit log, source code escrow, shared cloud on AWS in EU / Ireland, dedicated environments in the AWS location you choose.
 - [Case Studies](https://netlicensing.io/case-studies/): Example solutions across industries.
 - [Blog](https://netlicensing.io/blog/): Articles on licensing models, software monetization, SaaS pricing, API licensing, IoT, security, and platform updates.
 - [Request a Demo](https://netlicensing.io/demo-optin/): Live demo access and newsletter signup; also accessible via the "Request a Demo" Calendly button sitewide.

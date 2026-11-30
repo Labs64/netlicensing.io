@@ -162,7 +162,7 @@ tags:
     <div class="col-md-12 NL_form_light NL_block">
         <div class="col-md-8 col-md-offset-2 NL_form_light_text">
             <h2>Licensing at Company Scale?</h2>
-            <span>NetLicensing Enterprise: self-hosted or dedicated, with SSO, audit log and a 99.5% SLA.<br>Custom development, priority feature requests and a technical manager for your rollout.</span>
+            <span>NetLicensing Enterprise: self-hosted, or managed in the AWS location you choose, with SSO, audit log and a 99.5% SLA.<br>Custom development, priority feature requests and a technical manager for your rollout.</span>
 
             <div class="row NL_cta_row">
                 <div class="col-sm-6 col-sm-offset-3">
@@ -266,7 +266,7 @@ tags:
     <div class="col-md-5 col-md-offset-1">
         <h3>Where is my data stored, and is it safe?</h3>
 
-        <p>NetLicensing is run by Labs64 GmbH in Munich, Germany, and hosted on AWS in Ireland. Your data is backed up regularly, all web and API traffic is encrypted, and you can have your data deleted at any time. <a href="{{ '/trust/' | relative_url }}">Trust and privacy details</a>.</p>
+        <p>NetLicensing is run by Labs64 GmbH in Munich, Germany, and the shared cloud is hosted on AWS in EU / Ireland. With Select and Enterprise, you can choose the AWS location of a managed dedicated environment. Your data is backed up regularly, all web and API traffic is encrypted, and you can have your data deleted at any time. <a href="{{ '/trust/' | relative_url }}">Trust and privacy details</a>.</p>
     </div>
     <div class="col-md-4 col-md-offset-1">
         <h3>I have more questions. Who do I ask?</h3>

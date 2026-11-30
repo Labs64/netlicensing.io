@@ -25,7 +25,7 @@ The website netlicensing.io exists to explain NetLicensing clearly, give each au
 
 Lead with these four, all confirmed by the user:
 
-1. **EU-operated.** Built and run by Labs64 GmbH in Munich, Germany; managed hosting on AWS in Ireland; a GDPR Data Processing Agreement for every vendor who asks.
+1. **EU-operated.** Built and run by Labs64 GmbH in Munich, Germany; shared cloud on AWS in EU / Ireland (Select and Enterprise choose the AWS location of a managed dedicated environment); a GDPR Data Processing Agreement for every vendor who asks.
 2. **No license server of your own.** Licensing as a service through one API and a hosted shop. Self-hosting (Docker Compose or Kubernetes) and dedicated environments are available with Enterprise.
 3. **Combinable licensing models.** Ready-to-use models (Try & Buy, Subscription, Discount, Multi-Feature, Pricing Table, Quota, Floating, Node-Locked, Pay-per-Use, Rental) that can be combined in one product, plus custom models.
 4. **Since 2010, and AI-ready.** In service since 2010; an MCP server for AI agents, and usage metering for AI products with the Pay-per-Use and Quota models.

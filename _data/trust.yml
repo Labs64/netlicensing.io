@@ -2,11 +2,11 @@
 # Select (extends Basic or Premium) and Enterprise are separate offerings.
 # Page order: cards, answers, shared job, review request, then the detail `sections`,
 # subprocessors and repositories. Update `reviewed` whenever you check the entries.
-reviewed: 2026-11-27
+reviewed: 2026-11-30
 
 # The four headline facts. icon = file name in img/features/.
 cards:
-  - { icon: "different_hosting_options", title: "Hosted in Ireland", text: "Managed hosting on AWS in the EU, run by Labs64 GmbH in Munich.", link: { label: "Processing locations", url: "#privacy" } }
+  - { icon: "different_hosting_options", title: "Hosted in EU", text: "Shared cloud on AWS in EU / Ireland. Select and Enterprise can choose another AWS location for a dedicated environment.", link: { label: "Processing locations", url: "#privacy" } }
   - { icon: "security_encryption", title: "Locked in Transit", text: "Encrypted connections, two-factor login and API keys limited by role.", link: { label: "Security measures", url: "#security" } }
   - { icon: "service_level_agreement", title: "99.5% Uptime", text: "Monthly, with service credits, for Select and Enterprise.", link: { label: "Read the SLA", url: "https://www.labs64.com/legal/terms-of-service/netlicensing/service-level-agreement-1-1/" } }
   - { icon: "escrow", title: "You Can Leave", text: "Export your data and have it deleted on request. Source code escrow with Enterprise.", link: { label: "How to export", url: "https://netlicensing.io/wiki/how-to-export-licensee-data" } }
@@ -22,7 +22,7 @@ answers:
 
 shared:
   ours:
-    - "Hosting on AWS in Ireland"
+    - "Hosting on AWS: EU / Ireland, or the location you choose (Select and Enterprise)"
     - "Encrypted web and API traffic"
     - "Regular backups"
     - "Telling you about data breaches"
@@ -49,7 +49,7 @@ sections:
       - { topic: "Use only on your instructions", text: "The DPA forbids us to use your customers' data for any purpose other than the one you specify (article 1).", links: [{ label: "Sample DPA (PDF)", url: "https://netlicensing.io/wiki/assets/docs/Labs64-NetLicensing-GDPR-DPA-V1.0_sample.pdf" }] }
       - { topic: "Requests from your customers", text: "Look up, correct, export and delete a customer's data yourself. If one of your customers contacts us directly, we pass the request on to you (DPA article 8).", links: [{ label: "Look up and correct", url: "https://netlicensing.io/wiki/how-to-access-and-update-licensee-data" }, { label: "Export", url: "https://netlicensing.io/wiki/how-to-export-licensee-data" }, { label: "Delete", url: "https://netlicensing.io/wiki/how-to-delete-licensee-data" }] }
       - { topic: "Ending your account", text: "On request we delete your account and the data it holds, except records we must keep by law, such as invoices.", links: [{ label: "Contact", url: "/contact/" }] }
-      - { topic: "Processing locations", text: "Managed hosting runs on AWS in Ireland. The DPA also permits processing outside the EU where an adequate level of protection is ensured (article 3), and we name the countries on request.", links: [{ label: "Sample DPA (PDF)", url: "https://netlicensing.io/wiki/assets/docs/Labs64-NetLicensing-GDPR-DPA-V1.0_sample.pdf" }] }
+      - { topic: "Processing locations", text: "The shared cloud runs on AWS in EU / Ireland. With a managed dedicated environment (Select and Enterprise), you choose the AWS location. The DPA also permits processing outside the EU where an adequate level of protection is ensured (article 3), and we name the countries on request.", links: [{ label: "Sample DPA (PDF)", url: "https://netlicensing.io/wiki/assets/docs/Labs64-NetLicensing-GDPR-DPA-V1.0_sample.pdf" }] }
       - { topic: "Audits", text: "The DPA sets out when you may have an independent third party audit our compliance with it (article 10).", links: [{ label: "Sample DPA (PDF)", url: "https://netlicensing.io/wiki/assets/docs/Labs64-NetLicensing-GDPR-DPA-V1.0_sample.pdf" }] }
       - { topic: "Supervisory authority", text: "The data protection authority responsible for Labs64 GmbH is the Bavarian State Office for Data Protection Supervision (BayLDA).", links: [{ label: "BayLDA", url: "https://www.lda.bayern.de/" }] }
   - id: security
@@ -83,7 +83,7 @@ sections:
 
 # Third parties that handle personal data. Add a row only when confirmed.
 subprocessors:
-  - { name: "Amazon Web Services (AWS)", purpose: "Managed hosting, data storage and backups", location: "Ireland (EU)" }
+  - { name: "Amazon Web Services (AWS)", purpose: "Managed hosting, data storage and backups", location: "Ireland (EU); dedicated environments: the AWS location you choose" }
 
 # Payment providers: the vendor connects their own account to NetLicensing Shop.
 payment_providers: ["PayPal", "Stripe"]

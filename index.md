@@ -51,7 +51,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
             <figure class="hover_effect"><figcaption>
                 <img loading="lazy" decoding="async" src="{{ '/img/features/different_hosting_options.png' | relative_url }}" alt="">
                 <h3>EU Operated</h3>
-                <p>In service since 2010, run by Labs64 GmbH in Germany, with managed hosting on AWS in Ireland.</p>
+                <p>In service since 2010, run by Labs64 GmbH in Germany, hosted on AWS in EU / Ireland. Select and Enterprise can choose the AWS location.</p>
                 <p class="NL_home_link"><a href="{{ '/trust/' | relative_url }}">Trust and privacy &rarr;</a></p>
             </figcaption></figure>
         </div>

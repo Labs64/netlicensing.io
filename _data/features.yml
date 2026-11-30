@@ -29,7 +29,7 @@
   show-default: true
 
 - name: "Availability"
-  description: "A managed cloud service hosted on AWS in Ireland, with a 99.5% uptime SLA on Select and Enterprise. Current status: <a href='https://status.netlicensing.io'>status.netlicensing.io</a>."
+  description: "A managed cloud service hosted on AWS in EU / Ireland, with a 99.5% uptime SLA on Select and Enterprise, which can also run in a dedicated environment in the AWS location you choose. Current status: <a href='https://status.netlicensing.io'>status.netlicensing.io</a>."
   icon: "/img/features/availability.png"
   show-default: true
 
@@ -47,7 +47,7 @@
   icon: "/img/features/virtualization_support.png"
 
 - name: "Different Hosting Options"
-  description: "<strong>Cloud</strong>: we run NetLicensing for you.<br/><strong>Dedicated or self-hosted</strong> (Enterprise): a dedicated environment that we operate, or your own installation with Docker Compose or Kubernetes."
+  description: "<strong>Cloud</strong>: we run NetLicensing for you on AWS in EU / Ireland.<br/><strong>Dedicated</strong> (Select and Enterprise): an environment that we operate in the AWS location you choose.<br/><strong>Self-hosted</strong> (Enterprise): your own installation with Docker Compose or Kubernetes."
   icon: "/img/features/different_hosting_options.png"
 
 - name: "Product Usage Tracking and Analytics"
