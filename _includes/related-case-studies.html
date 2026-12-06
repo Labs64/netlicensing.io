@@ -88,7 +88,7 @@
     <a href="{{ casestudy.url }}" class="NL_cases_card col-lg-6">
         <div>
             <div class="view view-info" aria-hidden="true">
-                <img loading="lazy" decoding="async" class="view-img" src="{{ casestudy.img | prepend: site.baseurl | prepend: site.url }}" alt=""/>
+                <picture>{% include webp-source.html image=casestudy.img %}<img loading="lazy" decoding="async" class="view-img" src="{{ casestudy.img | prepend: site.baseurl | prepend: site.url }}" alt=""/></picture>
 
                 <div class="mask">
                     <img loading="lazy" decoding="async" alt=""

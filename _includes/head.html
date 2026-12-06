@@ -58,24 +58,25 @@
     {% include cookieconsent.html %}
     {% include google-analytics.html %}
     {% include google-ads.html %}
-    {% include yandex-metrika.html %}
     {% include microsoft-clarity.html %}
     {% include opengraph.html %}
     {% include twittercard.html %}
     {% include dublincore.html %}
     {% include jsonld.html %}
 
-    {% if site.yandex-verification %}
-    <meta name="yandex-verification" content="{{ site.yandex-verification }}"/>
-    {% endif %}
     {% if site.norton-safeweb-site-verification %}
     <meta name="norton-safeweb-site-verification" content="{{ site.norton-safeweb-site-verification }}" />
     {% endif %}
 
     <!-- Custom Fonts, CSS -->
     {% assign asset_version = site.time | date: '%Y%m%d%H%M' %}
+    {% comment %} Non-critical CSS (web fonts use font-display: swap; icon font) loads without blocking first render. {% endcomment %}
+    <link rel="stylesheet" href="{{ '/css/roboto.css' | prepend: site.baseurl }}" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="{{ '/css/font-awesome.4.5.0.min.css' | prepend: site.baseurl }}" media="print" onload="this.media='all'">
+    <noscript>
     <link rel="stylesheet" href="{{ '/css/roboto.css' | prepend: site.baseurl }}">
     <link rel="stylesheet" href="{{ '/css/font-awesome.4.5.0.min.css' | prepend: site.baseurl }}">
+    </noscript>
     {% if page.use_slick %}
     <link rel="stylesheet" href="{{ '/css/slick.1.8.1.css' | prepend: site.baseurl }}">
     <link rel="stylesheet" href="{{ '/css/slick-theme.1.8.1.css' | prepend: site.baseurl }}">

@@ -228,7 +228,7 @@ Image folders and names: blog `img/blog/netlicensing-<slug>.png` (hero 1200×630
 - JSON-LD is one linked `@graph`: Organization, WebSite, WebPage, BreadcrumbList everywhere; BlogPosting (posts), Article (case studies), SoftwareApplication (home), FAQPage (`/pricing/`).
 - `robots.txt` explicitly allows AI search and assistant crawlers and lists all sitemaps.
 - `llms.txt` follows the llms.txt standard. Update it when features or licensing models are added, plans or pricing change, major integrations ship (e.g. MCP tools, payment providers) or positioning changes.
-- Analytics IDs live in `_config.yml` (`google_analytics_tracking_id`, `yandex_metrika_tracking_id`, `microsoft_clarity_tracking_id`; currently disabled). Zoho SalesIQ chat is active (`zoho_salesiq_code`). Calendly is enabled via `calendly_enabled: true` (`_includes/calendly.html`). Treat consent and analytics changes as "ask first".
+- Analytics IDs live in `_config.yml` (`google_analytics_tracking_id`, `microsoft_clarity_tracking_id`; currently disabled). Zoho SalesIQ chat is active (`zoho_salesiq_code`). Calendly is enabled via `calendly_enabled: true` (`_includes/calendly.html`). Treat consent and analytics changes as "ask first".
 
 ---
 

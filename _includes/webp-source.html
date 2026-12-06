@@ -3,7 +3,7 @@
   {% include webp-source.html image=post.image.url %}
 {%- endcomment -%}
 {%- if include.image -%}
-{%- assign webp = include.image | replace: ".png", ".webp" | replace: ".jpg", ".webp" | replace: ".jpeg", ".webp" -%}
+{%- assign webp = include.image | replace: ".png", ".webp" | replace: ".jpg", ".webp" | replace: ".jpeg", ".webp" | replace: ".gif", ".webp" -%}
 {%- if webp != include.image -%}
 {%- assign webp_file = site.static_files | where: "path", webp | first -%}
 {%- if webp_file %}<source srcset="{{ webp | relative_url }}" type="image/webp">{% endif -%}

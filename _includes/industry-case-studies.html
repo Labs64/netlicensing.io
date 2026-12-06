@@ -79,9 +79,9 @@
         <a href="{{ case_study.url | relative_url }}" class="NL_cases_card col-lg-6">
             <div>
                 <div class="view view-info" aria-hidden="true">
-                    <img loading="lazy" decoding="async" class="view-img"
+                    <picture>{% include webp-source.html image=case_study.img %}<img loading="lazy" decoding="async" class="view-img"
                          src="{{ case_study.img | prepend: site.baseurl | prepend: site.url }}"
-                         alt=""/>
+                         alt=""/></picture>
                     <div class="mask">
                         <img loading="lazy" decoding="async" alt=""
                              src="{{ '/img/labs64-avatar-30x30.png' | prepend: site.baseurl | prepend: site.url }}"/>

@@ -183,7 +183,7 @@ POST /core/v2/rest/licensee/CUSTOMER-123/validate
     {%- for study in studies %}
     <div class="col-md-4"{% if forloop.index > 3 %} hidden{% endif %}>
         <a class="NL_home_example" href="{{ study.url | relative_url }}">
-            <img loading="lazy" decoding="async" src="{{ study.img | relative_url }}" alt="">
+            <picture>{% include webp-source.html image=study.img %}<img loading="lazy" decoding="async" src="{{ study.img | relative_url }}" alt=""></picture>
             <h3>{{ study.title }}</h3>
             <p>{{ study.description }}</p>
         </a>
