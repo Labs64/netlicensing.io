@@ -22,7 +22,7 @@ NetLicensing is an all-in-one licensing automation platform for digital products
 - **Backup & Restore**: Export and re-import full product configuration for business continuity.
 - **Notifications**: Webhook notifications (HTTPS POST with a configurable payload) for these events: new licensee, new license, warning-level change and processed payment transaction.
 - **EU VAT Support**: Compliant EU VAT handling for customers in European markets (Basic plan and above).
-- **Client Libraries**: Open-source (Apache 2.0) client libraries for Java, C#/.NET, PHP, JavaScript/Node.js, Kotlin and C++. Other languages, such as Python, call the REST API directly or generate a client from the OpenAPI specification.
+- **Client Libraries**: Open-source (Apache 2.0) client libraries for Java, C#/.NET, PHP, JavaScript/Node.js, Python, Kotlin and C++. Other languages call the REST API directly or generate a client from the OpenAPI specification.
 - **NetLicensing MCP Server**: A Model Context Protocol (MCP) server that exposes the full NetLicensing REST API as tools consumable by AI assistants and LLM agents (Claude, GitHub Copilot, etc.). Enables AI-driven license management workflows directly from chat interfaces.
 - **AI Usage-Based Licensing**: Vendors can sell AI usage (tokens, API calls, agent runs) as Pay-per-Use credits or limit it with quotas.
 
@@ -174,10 +174,11 @@ Official open-source Labs64 client libraries on GitHub (Apache License 2.0):
 - **C# / .NET** — https://github.com/Labs64/NetLicensingClient-csharp (NuGet `NetLicensingClient-csharp`)
 - **PHP** — https://github.com/Labs64/NetLicensingClient-php (Composer `labs64/netlicensingclient-php`)
 - **JavaScript / Node.js** — https://github.com/Labs64/NetLicensingClient-javascript (npm `netlicensing-client`)
+- **Python** — https://github.com/Labs64/NetLicensingClient-python (PyPI `netlicensing-client`)
 - **Kotlin** — https://github.com/Labs64/NetLicensingClient-kotlin
 - **C++** — https://github.com/Labs64/NetLicensingClient-cpp
 
-There is no Python client library: Python applications call the REST API directly (guide: https://netlicensing.io/wiki/python-software-licensing).
+Python guide: https://netlicensing.io/wiki/python-software-licensing. Other languages call the REST API directly or generate a client from the OpenAPI specification.
 
 ## Use Cases
 
