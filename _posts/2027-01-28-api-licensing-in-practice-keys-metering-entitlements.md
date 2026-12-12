@@ -25,6 +25,12 @@ The first paying customer of an API usually asks two questions in the same email
 
 [API Licensing 101]({{ "/blog/2024/01/30/api-licensing-101-generating-recurring-revenue-from-your-apis/" | relative_url }}) covers the business models. This follow-up builds the check itself.
 
+**Before you start**
+
+- Python 3.
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- A product with a Pay-per-Use module `M-API`, licensee `CUSTOMER-123` with some credits, and an API key. Pay-per-Use needs the Premium plan or higher.
+
 ## Key takeaways
 
 - Your API authenticates the caller. The license service answers what that customer may still do.

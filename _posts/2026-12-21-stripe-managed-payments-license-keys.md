@@ -20,6 +20,12 @@ sitemap:
 
 A customer pays on Friday night. Stripe takes the money, works out the tax and sends the receipt. Then your application asks a question Stripe won't answer: is this person allowed to use the product?
 
+**Before you start**
+
+- A Stripe account with Managed Payments in a sandbox, and `STRIPE_SECRET_KEY` exported.
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}{:rel="noopener"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- A product and license template in NetLicensing, and `NETLICENSING_API_KEY` exported.
+
 ## Key takeaways
 
 - Stripe Managed Payments is a merchant-of-record service for digital products. License keys are your job.

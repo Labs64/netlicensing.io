@@ -21,11 +21,18 @@ sitemap:
     - /img/blog/netlicensing-decoupled-licensing-hero.png
     - /img/blog/netlicensing-authn-authz-licensing.png
     - /img/blog/netlicensing-embedded-vs-centralized.png
+last_modified_at: 2026-12-12
 ---
 
 Search almost any mature codebase for `if (edition == "PRO")` and you'll find it in more places than anyone expected. In the UI. In the export service. In a background job someone wrote four years ago. In a hotfix with a comment that says "temporary".
 
 That's licensing logic that grew organically, and it's one of the most expensive kinds of technical debt, because it sits right where your revenue is. This post is for architects and developers who'd like to pull it out into one well-defined place.
+
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- An [API key](https://netlicensing.io/wiki/security), and the product, modules, license templates and licensee named in the samples (replace the `YOUR_...` and example numbers with yours).
+- `curl`.
 
 ## Key takeaways
 

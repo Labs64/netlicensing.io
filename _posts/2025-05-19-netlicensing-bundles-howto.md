@@ -26,6 +26,11 @@ last_modified_at: 2026-12-12
 
 In the competitive world of software distribution, offering flexible and attractive licensing options is key to maximizing sales and customer satisfaction. Recognizing this need, Labs64 NetLicensing is excited to announce its powerful *"Bundles"* feature. This addition empowers software vendors to package multiple product features together, simplifying the purchasing process for customers and opening up new possibilities for tailored offers and pricing strategies.
 
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- A bundle and a licensee, and an API key that may create licenses.
+
 ## What are Bundles in NetLicensing?
 
 At its core, the Bundles feature allows you to group existing NetLicensing features into a single, sellable unit – a *"Bundle"*. Think of it as creating a curated package of your software products or features under a single entitlement.

@@ -28,6 +28,12 @@ A customer installs your Helm chart on a Friday. By Monday an autoscaler has tur
 
 Helm packages and deploys software, and Kubernetes runs it. Neither one knows anything about commercial licenses, so every vendor builds that part. It helps to keep two words apart: *licensing* is the legal right to use the software, and *enforcement* is the code that checks it.
 
+**Before you start**
+
+- Docker, `kubectl`, Helm, OpenSSL and a Kubernetes cluster (k3d or kind is enough).
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}{:rel="noopener"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- Floating needs the Premium plan or higher; the offline file and the hook use a Subscription module.
+
 ## Key takeaways
 
 - Take the license from a Secret the customer creates. Keep it out of Helm values.

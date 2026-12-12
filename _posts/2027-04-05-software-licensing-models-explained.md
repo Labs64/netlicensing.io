@@ -27,6 +27,11 @@ Everyone is arguing about price, but the open question comes earlier: **what exa
 
 A software licensing model is the rule that decides what a customer may use, for how long and how much.
 
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- `curl`, and a product `P-CAD` with a Floating module `M-SEATS` and a Node-Locked module `M-RENDER` (Premium plan or higher).
+
 ## Key takeaways
 
 - Start with the limit: time, features, devices, concurrent sessions, consumption, capacity or nothing.

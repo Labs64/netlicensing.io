@@ -30,6 +30,11 @@ Then comes the less glamorous part: someone has to make the promotion work. Who 
 
 This guide covers the practical side: which discount types exist, how to plan a campaign, and how the **Discount licensing model in NetLicensing** handles the mechanics at checkout.
 
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- An existing product, and an admin API key (`ROLE_APIKEY_ADMIN`) for the two configuration calls.
+
 ## Key takeaways
 
 - A **percentage** discount scales with the order; a **fixed** discount gives the same value on every order.

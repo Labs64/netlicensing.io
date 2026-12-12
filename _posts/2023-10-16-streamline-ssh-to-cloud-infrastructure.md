@@ -13,6 +13,7 @@ tags:
   - Cloud
   - Infrastructure
   - Development
+last_modified_at: 2026-12-12
 ---
 
 Building IT infrastructure using cloud services represents a cutting-edge approach for small companies and startups. It eliminates the need to invest in, maintain, and set up physical hardware while providing industry-standard resiliency and security. Typically, this infrastructure involves placing virtual hosts that provide services in a private network and exposing these services over secure protocols like HTTPS through a reverse proxy acting as a gateway accessible from the internet. This setup ensures that the servers hosting the services remain protected from internet-based attacks. However, it can pose challenges for legitimate users who require access to these servers for maintenance. This typically involves a two-step process: first, logging into a gateway server with access to the private network, and then logging into the target server, with SSH being the assumed login method.
@@ -22,6 +23,10 @@ To streamline this process, the SSH ProxyCommand directive can be efficiently us
 Given the frequent changes in cloud service hosts, adding them to the `known_hosts` repository may not be practical. To address this, we disable the addition by directing it to a dummy known hosts file. Adjustments for Windows may be needed (use `NUL` instead of `/dev/null`). Disabling host key fingerprint confirmation is also necessary to avoid prompts with each connection. And even though it may overall appear less secure, in practice with such dynamic environments the hosts fingerprints typically not verified anyway, even when asked, so the net effect is the same, but more convenient.
 
 Here's an example of the corresponding SSH configuration that can be added to the `~/.ssh/config` file:
+
+**Before you start**
+
+- OpenSSH 9.2 or newer (for `EnableEscapeCommandline`), a gateway host and target hosts you can reach, and their private keys. Replace the example host names, users and key paths.
 
 ```ssh-config
 Host *.private.net.domain

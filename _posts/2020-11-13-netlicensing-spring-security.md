@@ -34,6 +34,11 @@ These steps needed to integrate NetLicensing customer entitlements validation in
 - Configure NetLicensing Product
 - Integrate NetLicensing RESTful API
 
+**Before you start**
+
+- Git and a JDK.
+- Your own NetLicensing API key (role Licensee), product number and product module number. The key shown in the code no longer works: replace all three values in `NetLicensingController` before you start the application.
+
 ## Setup Spring Security Project
 
 ### Prerequisites
@@ -186,11 +191,11 @@ public String greeting(Model model) throws NetLicensingException {
 
     // NetLicensing configuration
     // API Key - min role needed: Licensee
-    final String NLIC_APIKEY = "ea624604-028e-458c-b5e5-85bc6620b890";
+    final String NLIC_APIKEY = "YOUR_API_KEY";
     // Product number
-    final String NLC_PRODUCT = "P1S85TDRU-DEMO";
+    final String NLC_PRODUCT = "YOUR_PRODUCT_NUMBER";
     // Product module number
-    final String NLC_MODULE = "MTGTOW8EC-DEMO";
+    final String NLC_MODULE = "YOUR_PRODUCT_MODULE_NUMBER";
 
     // Initiate NetLicensing context
     final Context context = new Context();

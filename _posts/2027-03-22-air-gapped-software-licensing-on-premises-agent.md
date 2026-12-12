@@ -25,6 +25,11 @@ The security officer is polite and completely clear: nothing inside this network
 
 You can still license software there. You have to move the answer inside, and accept that it is only as fresh as the last time someone carried it across.
 
+**Before you start**
+
+- For the Agent: the Select plan, a Java 8 runtime, the Agent JAR and a smart card (or `--without-card`).
+- For `seat.py`: Python 3, a Floating module with a license, a licensee and an API key.
+
 ## Key takeaways
 
 - Two routes work without a connection: a **signed offline file** per licensee, or the **NetLicensing Agent** on a local server.

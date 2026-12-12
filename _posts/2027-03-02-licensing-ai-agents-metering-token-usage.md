@@ -25,6 +25,11 @@ At 02:00 an agent decides a task needs one more search, then another, then four 
 
 Agents do not tire or hesitate, so the limit has to live somewhere they cannot talk their way past. This article shows patterns for that. Nobody has settled them yet, and we say where the choices are yours.
 
+**Before you start**
+
+- Python 3 and `nlic.py` from [the API licensing guide](/blog/2027/01/28/api-licensing-in-practice-keys-metering-entitlements/).
+- A Pay-per-Use module `M-AGENT`, a licensee `CUSTOMER-123` with credits, and `NLIC_API_KEY` exported.
+
 ## Key takeaways
 
 - License the **customer**, then decide how its agents share the allowance.

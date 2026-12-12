@@ -25,6 +25,12 @@ A design studio has twelve people, seven workstations and a build server that wa
 
 The answer depends on what you want to count. Node-locked licensing counts places where the software may run. Floating licensing counts how many are running it right now.
 
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- `curl`, and `jq` for the wrapper script.
+- A product with a Node-Locked module (`M-NODE`) and a Floating module (`M-FLOAT`), each with a license template, and a licensee (`CUSTOMER-123`). Both models need the Premium plan or higher.
+
 ## Key takeaways
 
 - **Node-locked** suits fixed machines and per-device pricing.

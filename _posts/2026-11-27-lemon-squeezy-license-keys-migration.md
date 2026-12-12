@@ -27,6 +27,12 @@ On November 16, 2026, [Lemon Squeezy announced that it is winding down](https://
 
 If your product checks Lemon Squeezy license keys, you have two things to move: the payments and the licenses. Lemon Squeezy's own migration path covers the payments. This guide is mostly about the licenses, which that path leaves out.
 
+**Before you start**
+
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}{:rel="noopener"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- Python 3, your Lemon Squeezy API key (`LS_API_KEY`) and a NetLicensing API key with the operation role (`NL_API_KEY`).
+- A product with a module and license template for each thing you sold.
+
 ## Key takeaways
 
 - Lemon Squeezy stops processing payments on March 31, 2027, and recommends starting your migration by mid-January.

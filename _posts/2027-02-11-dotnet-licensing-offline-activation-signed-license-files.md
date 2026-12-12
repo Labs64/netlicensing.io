@@ -25,6 +25,12 @@ Your .NET desktop tool works on a factory floor where the Wi-Fi stops at the off
 
 That is the case for a signed license file: a statement you create while connected, and the application can verify on its own. Here is how to build the whole path with the NetLicensing C# client.
 
+**Before you start**
+
+- The .NET SDK and OpenSSL.
+- A NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- A product with the module you check, a licensee, and an API key with the role `ROLE_APIKEY_LICENSEE`; for offline files, the RSA key attached to it.
+
 ## Key takeaways
 
 - Install `NetLicensingClient-csharp` from NuGet and validate online whenever you can.

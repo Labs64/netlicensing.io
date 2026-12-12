@@ -36,6 +36,7 @@ tags:
   - hint
   - hotspot
   - flow
+last_modified_at: 2026-12-12
 ---
 
 New customers retention is a big concern for almost every SaaS provider. To engage new customers you need to help them reach *"Aha!"* moment faster.
@@ -43,6 +44,10 @@ New customers retention is a big concern for almost every SaaS provider. To enga
 One of the proven tactics here is to offer a *Guided Product Tour*.
 
 Numerous libraries allow you to create own guided product tours and onboard customers quickly. But today we want to present you another one - [GuideChimp](https://www.labs64.com/guidechimp/){:target="_blank"} - a lightweight and extensible library that allows creating guided tours easily by every user, even inexperienced in web development.
+
+**Before you start**
+
+- A web page with elements whose ids match the `element` selectors (`#id1`, `#id2`) and a button with the id `startTour`.
 
 ## Why is GuideChimp different?
 

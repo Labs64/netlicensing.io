@@ -30,6 +30,10 @@ There are several free JavaScript-based product tour libraries available, such a
 
 Among these libraries, [GuideChimp](https://www.labs64.com/guidechimp/){:target="_blank"} provides all the essential features to enable product tour on any website or webapp.
 
+**Before you start**
+
+- A web page and, for the npm route, Node.js.
+
 ## Why GuideChimp is different?
 
 - GuideChimp is a well-maintained library with great support and documentation.

@@ -26,6 +26,13 @@ A customer emails on a Monday morning: "We reinstalled the laptop and now your s
 
 Pick that string well and node-locked licensing is quiet. Pick it badly and your support inbox does the work. Here is a generator you can try right away, then the code and the pitfalls behind it.
 
+**Before you start**
+
+- Python 3, Node.js or Java 11+, depending on the version you use.
+- On Linux, `/etc/machine-id` must exist (minimal containers often have none).
+- For the validation call: a NetLicensing vendor account ([register](https://ui.netlicensing.io/#/register){:target="_blank"}). To try the calls first, the public demo account (user `demo`, password `demo`) works too.
+- A product with a Node-Locked module (Premium plan or higher) and a licensee.
+
 ## Key takeaways
 
 - A machine ID is a value your application reads or builds on a device, so it can recognise that device again.
