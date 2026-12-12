@@ -21,6 +21,7 @@ sitemap:
     - /img/blog/netlicensing-discounts-guide-hero.png
     - /img/blog/netlicensing-discount-percent-vs-fix.png
     - /img/blog/netlicensing-discount-checkout-flow.png
+last_modified_at: 2026-12-12
 ---
 
 A well-timed discount can turn a hesitant prospect into a customer. It can give a launch some momentum, help a partner close a deal, or give existing customers a reason to upgrade.
@@ -197,27 +198,25 @@ A few rules from the model worth knowing: percentage values range from 0 to 100,
 
 If you prefer to manage licensing configuration in code, you can create a Discount Product Module and its license template through the NetLicensing REST API.
 
+These calls change your configuration, so use an API key with the admin role (`ROLE_APIKEY_ADMIN`); narrower keys are refused. Replace `PRODUCT-01` with your product number.
+
 First, create a Product Module configured with the `Discount` licensing model:
 
-```http
-POST https://go.netlicensing.io/core/v2/rest/productmodule
-Accept: application/xml
-Content-Type: application/x-www-form-urlencoded
-
-productNumber=PRODUCT-01&number=DISCOUNT-MODULE-01&name=Promo+discounts&licensingModel=Discount
+```sh
+curl -X POST https://go.netlicensing.io/core/v2/rest/productmodule \
+  -u "apiKey:YOUR_API_KEY" -H "Accept: application/xml" \
+  -d "productNumber=PRODUCT-01&number=DISCOUNT-MODULE-01&name=Promo+discounts&licensingModel=Discount"
 ```
 
 Then create a license template for the offer:
 
-```http
-POST https://go.netlicensing.io/core/v2/rest/licensetemplate
-Accept: application/xml
-Content-Type: application/x-www-form-urlencoded
-
-productModuleNumber=DISCOUNT-MODULE-01&number=WINTER10&name=Winter+sale&licenseType=FEATURE&promoCode=WINTER10&discountType=PERCENT&discountAmount=10&minCartTotal=50&startDate=2026-12-01&endDate=2026-12-31
+```sh
+curl -X POST https://go.netlicensing.io/core/v2/rest/licensetemplate \
+  -u "apiKey:YOUR_API_KEY" -H "Accept: application/xml" \
+  -d "productModuleNumber=DISCOUNT-MODULE-01&number=WINTER10&name=Winter+sale&licenseType=FEATURE&promoCode=WINTER10&discountType=PERCENT&discountAmount=10&minCartTotal=50&startDate=now&endDate=2027-12-31"
 ```
 
-This example creates a 10% discount with a minimum cart subtotal of 50 and a validity period covering December 2026.
+This example creates a 10% discount with a minimum cart subtotal of 50 that is valid from now until the end of 2027. A `startDate` in the past is rejected, so use `now` or a future date.
 
 For a fixed-amount discount, use `discountType=FIX` and provide both `discountAmount` and `discountCurrency`. For example, a €5 discount uses `discountAmount=5` and `discountCurrency=EUR`.
 

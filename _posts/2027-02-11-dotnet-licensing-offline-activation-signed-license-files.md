@@ -71,13 +71,16 @@ public static class License
 
 `Allows` uses `TryGetValue` on purpose: for an unknown module number the client returns an empty result, so reading `valid` directly would throw.
 
-We checked these calls against the client source code, but did not compile this article's snippets. Build them in your own project first.
+We compiled these snippets against the published `NetLicensingClient-csharp` package and ran the online and offline checks.
 
 ## Cache with the TTL
 
 Every response carries a time until which you may reuse it:
 
 ```csharp
+// licenseeNumber and apiKey are your values; keep `cached` between calls
+ValidationResult cached = null;
+
 if (cached == null || DateTime.UtcNow > cached.getTtl().ToUniversalTime())
 {
     cached = License.Check(licenseeNumber, apiKey);

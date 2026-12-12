@@ -153,6 +153,9 @@ Compare the first two rows. For twenty users with a peak of eight at once, the t
 Say you sell an engineering tool: shared seats for the desktop application, plus a node-locked module for a render server. In [NetLicensing](https://netlicensing.io/wiki/licensing-models) that is one product with two modules. A single validation call can carry the parameters for both:
 
 ```shell
+export NLIC_API_KEY="YOUR_API_KEY" LICENSEE="YOUR_LICENSEE_NUMBER"
+export SESSION_ID="host-42" NODE_SECRET="YOUR_FINGERPRINT"
+
 curl -X POST -u "apiKey:${NLIC_API_KEY}" -H "Accept: application/json" \
   -d "productNumber=P-CAD" \
   -d "productModuleNumber0=M-SEATS&sessionId0=${SESSION_ID}&action0=checkOut" \

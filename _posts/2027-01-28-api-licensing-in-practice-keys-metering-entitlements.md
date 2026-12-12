@@ -70,7 +70,7 @@ The difference between the first two catches people out. **Pay-per-Use** counts 
 
 ## A runnable gateway
 
-The example uses only the Python standard library. The first file calls NetLicensing:
+The example uses only the Python standard library. The first file, `nlic.py`, calls NetLicensing:
 
 ```python
 import base64, json, os, urllib.error, urllib.parse, urllib.request
@@ -100,7 +100,7 @@ def validate(licensee, fields):
     return modules
 ```
 
-The second is the API itself. It checks the key, checks the path, reserves one credit and answers:
+The second, `gateway.py`, is the API itself. It checks the key, checks the path, reserves one credit and answers:
 
 ```python
 import hashlib, os, urllib.error

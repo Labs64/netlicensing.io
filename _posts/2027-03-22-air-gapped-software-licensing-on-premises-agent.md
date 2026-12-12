@@ -49,8 +49,8 @@ On a machine with internet access, export the licensees the site needs. Option n
 
 ```bash
 java -jar netlicensing-agent.jar --action=export-assets \
-  --nlic.username=<vendor> --nlic.password=<password> \
-  --licensees=<number1>,<number2> --serial-number=<smart card serial> --output=./transfer
+  --nlic.username=YOUR_USERNAME --nlic.password=YOUR_PASSWORD \
+  --licensees=LICENSEE_1,LICENSEE_2 --serial-number=YOUR_SMARTCARD_SERIAL --output=./transfer
 ```
 
 Carry the files and the JAR into the isolated network through your approved transfer process. The files contain sensitive data. Then:
@@ -66,7 +66,7 @@ Point your application's API base URL at the Agent. It does not encrypt traffic 
 
 ## Concurrent seats from CI and Kubernetes
 
-Pods and runners come and go, which suits [Floating](https://netlicensing.io/wiki/floating): each takes a seat under its own session ID and returns it when it is done. This wrapper does that around any command, using the official [Python client](https://netlicensing.io/wiki/python-software-licensing). Install it with `pip install netlicensing-client==1.1.1`.
+Pods and runners come and go, which suits [Floating](https://netlicensing.io/wiki/floating): each takes a seat under its own session ID and returns it when it is done. This wrapper does that around any command, using the official [Python client](https://netlicensing.io/wiki/python-software-licensing). Install it with `pip install netlicensing-client==1.1.1` and save the code as `seat.py`.
 
 ```python
 """seat.py: hold a floating seat while a command runs."""
@@ -99,12 +99,12 @@ finally:
 sys.exit(code)
 ```
 
-Point the client at the Agent and run your job through the wrapper:
+Point the client at the Agent and run your job through the wrapper. Replace the `echo` command with your own:
 
 ```sh
 export NETLICENSING_BASE_URL="http://agent-host:8080/rest"   # use your TLS proxy in production
-export NETLICENSING_API_KEY="..." NLIC_LICENSEE="..." NLIC_MODULE="..."
-python seat.py ./run-tests.sh
+export NETLICENSING_API_KEY="YOUR_API_KEY" NLIC_LICENSEE="YOUR_LICENSEE_NUMBER" NLIC_MODULE="YOUR_MODULE_NUMBER"
+python seat.py echo "job ran with a seat"
 ```
 
 We tested the script against the NetLicensing cloud API, not against an Agent. The checkout lifetime is your safety net: choose a `maxCheckoutValidity` longer than a normal job, and check out again during longer ones. If a pod is killed without returning its seat, the seat is freed when the checkout expires.

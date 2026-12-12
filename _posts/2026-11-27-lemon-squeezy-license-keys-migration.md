@@ -18,6 +18,7 @@ sitemap:
   images:
     - /img/blog/netlicensing-lemon-squeezy-migration-hero.png
     - /img/blog/netlicensing-lemon-squeezy-migration-flow.png
+last_modified_at: 2026-12-12
 ---
 
 A customer reinstalls your app on a Friday evening and pastes in the license key they bought last spring. Today, Lemon Squeezy answers. The question for the coming months is who answers after your move.
@@ -158,7 +159,7 @@ for key_id, key in ls_keys():
                       "licenseTemplateNumber": template, "active": "true"}
     if expires:
         days = math.ceil((expires - now).total_seconds() / 86400)
-        license_fields.update(startDate=now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        license_fields.update(startDate="now",
                               timeVolume=days, timeVolumePeriod="DAY")
     if not DRY_RUN:
         create("/licensee", {"productNumber": PRODUCT, "number": key["key"],

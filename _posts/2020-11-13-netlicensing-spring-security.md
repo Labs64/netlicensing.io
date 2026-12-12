@@ -17,6 +17,7 @@ tags:
 author:
   name: Alexey Averikhin
   url: https://netlicensing.io
+last_modified_at: 2026-12-12
 ---
 
 Recently we started a journey through user **A**uthentication-**A**uthorization and entitlements **V**alidation process with the article [What is Authentication-Authorization-Validation Framework](/blog/2020/09/24/authenticate-authorize-validate-framework/).
@@ -43,14 +44,14 @@ These steps needed to integrate NetLicensing customer entitlements validation in
 Spring Security demo project can be cloned or forked on [GitHub](https://github.com/spring-guides/gs-securing-web){:target="_blank"}{:rel="noopener nofollow"}.
 
 ```shell
-> git clone https://github.com/Labs64/gs-securing-web
+git clone https://github.com/Labs64/gs-securing-web
 ```
 
 After clone, you can verify your setup and preconditions by executing:
 
 ```shell
-> cd complete
-> ./mvnw spring-boot:run
+cd complete
+./mvnw spring-boot:run
 ```
 
 First execution might take a bit more time, as all needed Maven project dependencies need to be downloaded in your local Maven repository.
@@ -228,7 +229,7 @@ Hello page was extended in order to show NetLicensing validation status and othe
 Now you can start the project again and verify NetLicensing integration.
 
 ```shell
-> ./mvnw spring-boot:run
+./mvnw spring-boot:run
 ```
 
 ## Conclusion

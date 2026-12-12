@@ -19,6 +19,7 @@ sitemap:
   images:
     - /img/blog/netlicensing-machine-id-hero.png
     - /img/blog/netlicensing-machine-id-flow.png
+last_modified_at: 2026-12-12
 ---
 
 A customer emails on a Monday morning: "We reinstalled the laptop and now your software says it isn't licensed." Nothing about their purchase changed. The only thing that moved was the string your application uses to recognise the machine.
@@ -65,6 +66,8 @@ The generator and the three programs below follow one recipe: trim and lowercase
 
 ### Python
 
+Save as `machine_id.py` and run `python3 machine_id.py`.
+
 ```python
 import hashlib, platform, re, subprocess
 from pathlib import Path
@@ -93,6 +96,8 @@ print(machine_id([os_identifier()], salt="my-product"))
 
 ### Node.js
 
+Save as `machine-id.js` and run `node machine-id.js`.
+
 ```javascript
 const { createHash } = require("node:crypto");
 const { execFileSync } = require("node:child_process");
@@ -118,6 +123,8 @@ console.log(machineId([osIdentifier()], "my-product"));
 ```
 
 ### Java
+
+Save as `MachineId.java` and run `java MachineId.java` (Java 11 or newer).
 
 ```java
 import java.nio.charset.StandardCharsets;
@@ -181,11 +188,10 @@ An identifier that can be linked to a person may count as personal data under th
 
 The [Node-Locked licensing model](https://netlicensing.io/wiki/node-locked) binds a license to one or more node secrets. Your application sends the hash with validation:
 
-```http
-POST https://go.netlicensing.io/core/v2/rest/licensee/CUSTOMER-123/validate
-Content-Type: application/x-www-form-urlencoded
-
-productModuleNumber0=M-NODE&nodeSecret0=<your SHA-256 value>
+```sh
+curl -u "apiKey:YOUR_API_KEY" -H "Accept: application/json" \
+  -d "productModuleNumber0=M-NODE&nodeSecret0=YOUR_SHA256_VALUE" \
+  https://go.netlicensing.io/core/v2/rest/licensee/CUSTOMER-123/validate
 ```
 
 In **client mode**, a new secret is stored the first time it appears, as long as the license quota still has a free slot. In **predefined mode**, you store the secrets in advance. When the quota is full, an unknown machine gets `valid=false`.

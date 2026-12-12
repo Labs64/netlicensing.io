@@ -19,6 +19,7 @@ tags:
 author:
   name: GuideChimp
   url: https://www.labs64.com/guidechimp/
+last_modified_at: 2026-12-12
 ---
 
 Step-by-step interactive guides and feature introduction tours is one of the techniques every marketer should know and adopt nowadays.
@@ -68,7 +69,7 @@ We will be using Node.js / npm method in this guide:
 
 Execute the following command in your Node.js environment:
 ```shell
-> npm install guidechimp
+npm install guidechimp
 ```
 
 or simply add the dependency to your `package.json` file:
@@ -115,7 +116,7 @@ Now we need to trigger GuideChimp tour start, e.g. on element click, page open o
 
 ```javascript
 // initialize GuideChimp class
-var guideChimp = GuideChimp(tourGuideChimp);
+var guideChimp = new GuideChimp(tourGuideChimp);
 document.querySelector('#guidechimp-demo').onclick = function () {
     // start tour via 'onclick' event
     guideChimp.start();

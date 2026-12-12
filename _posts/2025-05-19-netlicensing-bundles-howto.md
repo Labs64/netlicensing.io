@@ -21,6 +21,7 @@ tags:
   - Product Feature
   - Software Package
   - Software Entitlement
+last_modified_at: 2026-12-12
 ---
 
 In the competitive world of software distribution, offering flexible and attractive licensing options is key to maximizing sales and customer satisfaction. Recognizing this need, Labs64 NetLicensing is excited to announce its powerful *"Bundles"* feature. This addition empowers software vendors to package multiple product features together, simplifying the purchasing process for customers and opening up new possibilities for tailored offers and pricing strategies.
@@ -83,7 +84,7 @@ The relevant API endpoint is:
 
 ```bash
 curl -X POST 'https://go.netlicensing.io/core/v2/rest/bundle/YOUR_BUNDLE_NUMBER/obtain' \
-  -H 'authorization: Basic base64(apiKey:YOUR_API_KEY)' \
+  --user 'apiKey:YOUR_API_KEY' \
   -H 'accept: application/json' \
   -H 'content-type: application/x-www-form-urlencoded' \
   --data-raw 'licenseeNumber=YOUR_LICENSEE_NUMBER'

@@ -83,10 +83,22 @@ def metered(licensee, tool, run):
     return run(), int(result["remainingQuantity"])
 ```
 
-It uses the small [NetLicensing helper from the API licensing guide]({{ "/blog/2027/01/28/api-licensing-in-practice-keys-metering-entitlements/" | relative_url }}), shown there in full. Wrap your tool handler:
+It uses the small [NetLicensing helper from the API licensing guide]({{ "/blog/2027/01/28/api-licensing-in-practice-keys-metering-entitlements/" | relative_url }}), shown there in full. Save the code below as `meter.py`, next to `nlic.py` from that guide:
+
+Then wrap your tool handler. This script stands in for one; run it with `NLIC_API_KEY=YOUR_API_KEY python3 demo.py`:
 
 ```python
-text, left = metered(customer_id, "summarize", lambda: summarize(document))
+from meter import metered
+
+customer_id = "CUSTOMER-123"  # from the caller's credentials
+
+
+def summarize(document):  # your real tool goes here
+    return document[:40]
+
+
+text, left = metered(customer_id, "summarize", lambda: summarize("A long document to summarize."))
+print(text, "| credits left:", left)
 ```
 
 We tested this against a mock of the documented validation response: enough credits runs the tool, and too few raises `OutOfCredits` without running it.
