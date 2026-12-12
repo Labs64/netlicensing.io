@@ -66,29 +66,48 @@ Point your application's API base URL at the Agent. It does not encrypt traffic 
 
 ## Concurrent seats from CI and Kubernetes
 
-Pods and runners come and go, which suits [Floating](https://netlicensing.io/wiki/floating): each takes a seat under its own session ID and returns it. Set `NLIC_URL` to the Agent in this wrapper:
+Pods and runners come and go, which suits [Floating](https://netlicensing.io/wiki/floating): each takes a seat under its own session ID and returns it when it is done. This wrapper does that around any command, using the official [Python client](https://netlicensing.io/wiki/python-software-licensing). Install it with `pip install netlicensing-client==1.1.1`.
 
-```sh
-#!/bin/sh
-# Take a floating seat for this replica, run the job, give the seat back.
-set -eu
-NLIC_URL="${NLIC_URL:-https://go.netlicensing.io/core/v2/rest}"
-SESSION="${HOSTNAME}"          # the pod name in Kubernetes
-MODULE="M-FLOAT"               # your Floating product module number
+```python
+"""seat.py: hold a floating seat while a command runs."""
+import os, signal, socket, subprocess, sys
 
-seat() {
-  curl --silent --show-error --fail --user "apiKey:${NLIC_API_KEY}" \
-    --header "Accept: application/json" \
-    --data "productModuleNumber0=${MODULE}&sessionId0=${SESSION}&action0=$1" \
-    "${NLIC_URL}/licensee/${LICENSEE}/validate"
-}
+from netlicensing import NetLicensingClient, ValidationParameters
 
-seat checkOut | grep -Eq '"name" *: *"valid" *, *"value" *: *"true"' || { echo "no free seat" >&2; exit 1; }
-trap 'seat checkIn >/dev/null || true' EXIT
-"$@"
+LICENSEE = os.environ["NLIC_LICENSEE"]
+MODULE = os.environ["NLIC_MODULE"]  # your Floating product module number
+SESSION = socket.gethostname()      # the pod name in Kubernetes
+client = NetLicensingClient()       # reads NETLICENSING_BASE_URL and NETLICENSING_API_KEY
+
+
+def seat(action):
+    parameters = ValidationParameters(
+        product_module_parameters={MODULE: {"sessionId": SESSION, "action": action}})
+    module = client.validate(LICENSEE, parameters).by_product_module(MODULE)
+    return module is not None and module.is_valid()
+
+
+if not seat("checkOut"):
+    sys.exit("license: no free seat")
+
+try:
+    job = subprocess.Popen(sys.argv[1:])
+    signal.signal(signal.SIGTERM, lambda *_: job.terminate())
+    code = job.wait()
+finally:
+    seat("checkIn")
+sys.exit(code)
 ```
 
-We tested the script against a mock of the documented API, not against an Agent. The checkout lifetime is your safety net: choose `maxCheckoutValidity` longer than a normal job, and repeat the check-out during long ones. If a pod is killed without its exit handler, the seat returns when the checkout expires.
+Point the client at the Agent and run your job through the wrapper:
+
+```sh
+export NETLICENSING_BASE_URL="http://agent-host:8080/rest"   # use your TLS proxy in production
+export NETLICENSING_API_KEY="..." NLIC_LICENSEE="..." NLIC_MODULE="..."
+python seat.py ./run-tests.sh
+```
+
+We tested the script against the NetLicensing cloud API, not against an Agent. The checkout lifetime is your safety net: choose a `maxCheckoutValidity` longer than a normal job, and check out again during longer ones. If a pod is killed without returning its seat, the seat is freed when the checkout expires.
 
 NetLicensing does not publish a Helm chart for the Agent in the documentation we used. If you package it yourself, plan for a single instance with persistent storage for its database, and test restarts and restores.
 

@@ -2775,3 +2775,39 @@
   author: "NetLicensing"
   publisher: "NetLicensing"
   creditlink: https://netlicensing.io
+
+- id: netlicensing-kubernetes-licensing-hero
+  source: /img/blog/netlicensing-kubernetes-licensing-hero.png
+  title: "Licensing software in Kubernetes clusters"
+  caption: "Licensing software in Kubernetes clusters"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-kubernetes-licensing-routes
+  source: /img/blog/netlicensing-kubernetes-licensing-routes.png
+  title: "Three routes to a licensing answer in a cluster"
+  caption: "Three routes to a licensing answer in a cluster"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-kubernetes-licensing-floating-seats
+  source: /img/blog/netlicensing-kubernetes-licensing-floating-seats.png
+  title: "Floating seats across Kubernetes replicas"
+  caption: "Floating seats across Kubernetes replicas"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-kubernetes-licensing-checkpoints
+  source: /img/blog/netlicensing-kubernetes-licensing-checkpoints.png
+  title: "Four places to check a license"
+  caption: "Four places to check a license"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
