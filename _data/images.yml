@@ -2811,3 +2811,30 @@
   author: "NetLicensing"
   publisher: "NetLicensing"
   creditlink: https://netlicensing.io
+
+- id: netlicensing-outcome-based-ai-pricing-hero
+  source: /img/blog/netlicensing-outcome-based-ai-pricing-hero.png
+  title: "Outcome-based AI pricing: what do you bill?"
+  caption: "Outcome-based AI pricing: what do you bill?"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-outcome-pricing-what-you-meter
+  source: /img/blog/netlicensing-outcome-pricing-what-you-meter.png
+  title: "What you meter and what you only hope for"
+  caption: "What you meter and what you only hope for"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-outcome-pricing-billable-units
+  source: /img/blog/netlicensing-outcome-pricing-billable-units.png
+  title: "From requests to billable units"
+  caption: "From requests to billable units"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
