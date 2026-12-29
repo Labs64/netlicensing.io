@@ -2838,3 +2838,93 @@
   author: "NetLicensing"
   publisher: "NetLicensing"
   creditlink: https://netlicensing.io
+
+- id: netlicensing-human-approval-ai-agents-hero
+  source: /img/blog/netlicensing-human-approval-ai-agents-hero.png
+  title: "Human approval for AI agents: a token is not consent"
+  caption: "Human approval for AI agents: a token is not consent"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-human-approval-ai-agents
+  source: /img/blog/netlicensing-human-approval-ai-agents.png
+  title: "Human approval for AI agents: token only versus a required human prompt (diagram)"
+  caption: "Human approval for AI agents: token only versus a required human prompt (diagram)"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-license-check-unknown-hero
+  source: /img/blog/netlicensing-license-check-unknown-hero.png
+  title: "License Check Failed? Valid, Invalid and Unknown"
+  caption: "License Check Failed? Valid, Invalid and Unknown"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-license-check-unknown
+  source: /img/blog/netlicensing-license-check-unknown.png
+  title: "One license check, three outcomes"
+  caption: "One license check, three outcomes"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-ai-agent-decisions-hero
+  source: /img/blog/netlicensing-ai-agent-decisions-hero.png
+  title: "What an AI Agent Should Never Decide"
+  caption: "What an AI Agent Should Never Decide"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-ai-agent-decisions
+  source: /img/blog/netlicensing-ai-agent-decisions.png
+  title: "The agent explains, the rule decides"
+  caption: "The agent explains, the rule decides"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-ai-cost-to-serve-hero
+  source: /img/blog/netlicensing-ai-cost-to-serve-hero.png
+  title: "AI Feature Pricing Beyond Tokens"
+  caption: "AI Feature Pricing Beyond Tokens"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-ai-cost-to-serve
+  source: /img/blog/netlicensing-ai-cost-to-serve.png
+  title: "What 1,000 AI tasks cost"
+  caption: "What 1,000 AI tasks cost"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-vendor-security-questions-hero
+  source: /img/blog/netlicensing-vendor-security-questions-hero.png
+  title: "10 Security Questions for a Licensing Provider"
+  caption: "10 Security Questions for a Licensing Provider"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
+
+- id: netlicensing-vendor-security-questions
+  source: /img/blog/netlicensing-vendor-security-questions.png
+  title: "Ten security questions, four places"
+  caption: "Ten security questions, four places"
+  license: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+  author: "NetLicensing"
+  publisher: "NetLicensing"
+  creditlink: https://netlicensing.io
