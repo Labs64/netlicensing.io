@@ -18,6 +18,8 @@ tags:
   - Cyber Resilience Act
   - Year-End Report
   - NetLicensing
+  - report
+  - NetLicensing MCP
 sitemap:
   images:
     - /img/blog/netlicensing-state-of-licensing-2026-hero.png
